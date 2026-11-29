@@ -1,0 +1,11 @@
+{{- $src := .Get "src" -}}
+{{- if not $src -}}{{ errorf "Le shortcode audio exige le paramètre src (fichier : %s)." .Page.File.Path }}{{ end -}}
+<figure class="media-audio">
+  {{ with .Get "titre" }}<figcaption>{{ . }}</figcaption>{{ end }}
+  <audio controls preload="none">
+    <source src="{{ partial "media-url.html" $src }}">
+    {{ i18n "audioUnsupported" }}
+  </audio>
+  {{ with .Get "duree" }}<p class="piece-meta">{{ i18n "duration" }} : {{ . }}</p>{{ end }}
+  {{ with .Get "transcription" }}<details><summary>{{ i18n "transcript" }}</summary><p>{{ . }}</p></details>{{ end }}
+</figure>

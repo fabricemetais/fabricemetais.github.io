@@ -1,0 +1,16 @@
+{{- $key := .Get 0 -}}
+{{- $target := false -}}
+{{- range where site.RegularPages "Params.translationKey" $key -}}
+  {{- $target = . -}}
+{{- end -}}
+{{- if not $target -}}
+  {{- range site.Sites -}}
+    {{- range where .RegularPages "Params.translationKey" $key -}}
+      {{- $target = . -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if not $target -}}
+  {{- errorf "Pièce introuvable pour la translationKey %q (fichier : %s)." $key .Page.File.Path -}}
+{{- end -}}
+<a href="{{ $target.RelPermalink }}">{{ $target.LinkTitle }}</a>

@@ -60,6 +60,11 @@ main { min-height: 55vh; padding-block: 2rem; }
 .page-header h1, .prose h1 { line-height: 1.2; }
 .prose { max-width: 42rem; }
 .prose img, .prose video { max-width: 100%; height: auto; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1rem; margin-block: 1.5rem; }
+.gallery figure { margin: 0; }
+.gallery img { width: 100%; }
+.media-audio audio, .media-video video { display: block; max-width: 100%; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 .piece-list { padding: 0; list-style: none; }
 .piece-list > li { padding-block: 1rem; border-top: 1px solid var(--border); }
 .piece-list h2 { margin: 0; font-size: 1.35rem; }

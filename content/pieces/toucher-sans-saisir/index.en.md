@@ -14,10 +14,14 @@ draft: false
 
 There is a closeness in touch that does not erase distance. The hand approaches, but what it encounters does not thereby become something to grasp. **EXAMPLE**: this fragment follows that movement as an experience rather than a definition.
 
-![Two lines drawing close without meeting.](/images/exemple-couverture.svg "Example image")
+{{< figure src="/images/exemple-couverture.svg" alt="Two lines drawing close without meeting." legende="Example image" >}}
 
-The experience moves between face and hand, between presence and what withdraws. It calls for another way of looking, attentive to what remains other. A short example sound accompanies the passage: [listen to the example sound](https://media.example.org/examples/touch.ogg). An [example video](https://media.example.org/examples/touch.mp4) extends the gesture.
+The experience moves between face and hand, between presence and what withdraws. It calls for another way of looking, attentive to what remains other.
 
-The question is not resolved through possession; it remains in a relation that makes room for the other.[^1]
+{{< audio src="examples/touch.ogg" titre="EXAMPLE — Sound excerpt" duree="00:18" transcription="A voice says: stay close without holding on." >}}
+
+{{< video src="examples/touch.mp4" poster="/images/exemple-couverture.svg" titre="EXAMPLE — Gesture of the hand" >}}
+
+The question is not resolved through possession; it remains in a relation that makes room for the other{{< cite "levinas1961" >}}.[^1]
 
 [^1]: Example note: a reference to be completed when revising the text.

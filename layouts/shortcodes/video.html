@@ -1,0 +1,12 @@
+{{- $src := .Get "src" -}}
+{{- if not $src -}}{{ errorf "Le shortcode video exige le paramètre src (fichier : %s)." .Page.File.Path }}{{ end -}}
+{{- $poster := .Get "poster" -}}
+<figure class="media-video">
+  {{ with .Get "titre" }}<figcaption>{{ . }}</figcaption>{{ end }}
+  <video controls preload="none" playsinline{{ with $poster }} poster="{{ partial "media-url.html" . }}"{{ end }}>
+    <source src="{{ partial "media-url.html" $src }}">
+    {{ with $.Get "sous-titres" }}<track kind="captions" src="{{ partial "media-url.html" . }}" srclang="{{ site.Language.Lang }}" label="{{ i18n "captions" }}" default>{{ end }}
+    {{ i18n "videoUnsupported" }}
+  </video>
+  <p><a href="{{ partial "media-url.html" $src }}">{{ i18n "videoFallback" }}</a></p>
+</figure>

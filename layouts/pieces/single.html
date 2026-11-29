@@ -8,7 +8,10 @@
         {{ with .Params.lieu }}<p><strong>{{ i18n "place" }} :</strong> {{ . }}</p>{{ end }}
         {{ with .Params.dates }}<p><strong>{{ i18n "dates" }} :</strong> {{ . }}</p>{{ end }}
       {{ end }}
-      {{ with .Params.image }}<img src="{{ . | relURL }}" alt="{{ $.Params.imageAlt | default "" }}" loading="lazy">{{ end }}
+      {{ with .Params.image }}
+        {{ if not $.Params.imageAlt }}{{ errorf "Une image de couverture exige imageAlt non vide (fichier : %s)." $.File.Path }}{{ end }}
+        <img src="{{ . | relURL }}" alt="{{ $.Params.imageAlt }}" loading="lazy">
+      {{ end }}
     </header>
     <div class="{{ if or (eq $kind "texte") (eq $kind "exposition") }}prose{{ else }}piece-body{{ end }}">
       {{ .Content }}

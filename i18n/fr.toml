@@ -42,6 +42,12 @@ other = "Toutes les pièces"
 other = "Transcription"
 [duration]
 other = "Durée"
+[audioUnsupported]
+other = "Votre navigateur ne peut pas lire cet audio."
+[videoUnsupported]
+other = "Votre navigateur ne peut pas lire cette vidéo."
+[captions]
+other = "Sous-titres"
 [videoFallback]
 other = "Lire la vidéo"
 [randomFallback]

@@ -42,6 +42,12 @@ other = "All pieces"
 other = "Transcript"
 [duration]
 other = "Duration"
+[audioUnsupported]
+other = "Your browser cannot play this audio."
+[videoUnsupported]
+other = "Your browser cannot play this video."
+[captions]
+other = "Captions"
 [videoFallback]
 other = "Watch the video"
 [randomFallback]

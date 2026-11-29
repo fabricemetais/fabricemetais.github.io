@@ -1,0 +1,13 @@
+{{- $id := .Get 0 -}}
+{{- $reference := false -}}
+{{- range hugo.Data.biblio -}}
+  {{- if eq .id $id -}}{{- $reference = . -}}{{- end -}}
+{{- end -}}
+{{- if not $reference -}}
+  {{- errorf "Référence bibliographique %q absente de data/biblio.json (fichier : %s)." $id .Page.File.Path -}}
+{{- end -}}
+{{- $author := "" -}}
+{{- with $reference.author -}}{{- $author = (index (index . 0) "family") -}}{{- end -}}
+{{- $year := "" -}}
+{{- with $reference.issued -}}{{- $year = printf "%v" (index (index (index . "date-parts") 0) 0) -}}{{- end -}}
+<a class="citation" href="{{ printf "bibliographie/#%s" $id | relLangURL }}">({{ $author }}, {{ $year }})</a>

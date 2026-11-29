@@ -1,0 +1,4 @@
+{{- if not .Text -}}
+  {{- errorf "Les images Markdown exigent un texte alt non vide (fichier : %s)." .Page.File.Path -}}
+{{- end -}}
+<img src="{{ .Destination | safeURL }}" alt="{{ .Text }}" loading="lazy"{{ with .Title }} title="{{ . }}"{{ end }}>

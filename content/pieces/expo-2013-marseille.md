@@ -16,8 +16,9 @@ draft: false
 
 **EXEMPLE.** Dans cette installation, un déplacement modifie lentement l'écoute de la salle. Les voix ne sont pas assignées à un visage ; elles se rapprochent puis s'éloignent, laissant au visiteur le soin de tracer son parcours.
 
-Le parcours fait écho au [fragment sur le toucher](../toucher-sans-saisir/). Les photographies ci-dessous sont de simples placeholders à remplacer.
+Le parcours fait écho au {{< voir "toucher-sans-saisir" >}}. Les photographies ci-dessous sont de simples placeholders à remplacer.
 
-![Vue d'ensemble d'une salle d'exposition d'exemple.](/images/exemple-salle.svg "Vue d'ensemble")
-
-![Détail d'une installation interactive d'exemple.](/images/exemple-detail.svg "Détail de l'installation")
+{{< galerie >}}
+{{< figure src="/images/exemple-salle.svg" alt="Vue d'ensemble d'une salle d'exposition d'exemple." legende="Vue d'ensemble" >}}
+{{< figure src="/images/exemple-detail.svg" alt="Détail d'une installation interactive d'exemple." legende="Détail de l'installation" >}}
+{{< /galerie >}}

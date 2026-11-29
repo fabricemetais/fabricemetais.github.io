@@ -1,0 +1,12 @@
+{{- $alt := .Get "alt" -}}
+{{- if not $alt -}}
+  {{- errorf "Le shortcode figure exige un texte alt non vide (fichier : %s)." .Page.File.Path -}}
+{{- end -}}
+{{- $src := .Get "src" -}}
+{{- if not $src -}}
+  {{- errorf "Le shortcode figure exige le paramètre src (fichier : %s)." .Page.File.Path -}}
+{{- end -}}
+<figure>
+  <img src="{{ partial "media-url.html" $src }}" alt="{{ $alt }}" loading="lazy">
+  {{ with .Get "legende" }}<figcaption>{{ . }}</figcaption>{{ end }}
+</figure>
