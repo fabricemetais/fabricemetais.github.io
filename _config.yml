@@ -1,0 +1,15 @@
+title: Fabrice Metais
+description: Site officiel de Fabrice Metais
+url: "https://fabricemetais.github.io"
+baseurl: ""
+theme: minima
+markdown: kramdown
+permalink: /:title/
+header_pages:
+  - biographie.md
+  - expositions.md
+  - oeuvres.md
+  - critiques.md
+  - presse.md
+  - liens.md
+  - contact.md
