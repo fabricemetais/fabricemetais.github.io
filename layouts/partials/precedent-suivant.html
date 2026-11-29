@@ -1,0 +1,9 @@
+{{ $pages := sort (where site.RegularPages "Section" "pieces") "Date" "asc" }}
+{{ range $index, $page := $pages }}
+  {{ if eq $page.RelPermalink $.RelPermalink }}
+    <nav class="chronology" aria-label="{{ i18n "allPieces" }}">
+      {{ if gt $index 0 }}{{ with index $pages (sub $index 1) }}<a rel="prev" href="{{ .RelPermalink }}">← {{ i18n "previous" }} : {{ .LinkTitle }}</a>{{ end }}{{ end }}
+      {{ if lt (add $index 1) (len $pages) }}{{ with index $pages (add $index 1) }}<a rel="next" href="{{ .RelPermalink }}">{{ i18n "next" }} : {{ .LinkTitle }} →</a>{{ end }}{{ end }}
+    </nav>
+  {{ end }}
+{{ end }}

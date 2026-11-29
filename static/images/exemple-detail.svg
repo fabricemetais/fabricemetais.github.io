@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Détail d'installation d'exemple</title>
+  <desc id="desc">Trois cercles reliés par une ligne fine.</desc>
+  <rect width="640" height="360" fill="#eee9df"/>
+  <path d="M100 180h440" stroke="#173b55" stroke-width="5"/>
+  <circle cx="145" cy="180" r="44" fill="#c7d5d9" stroke="#173b55" stroke-width="5"/>
+  <circle cx="320" cy="180" r="44" fill="#e1c4aa" stroke="#173b55" stroke-width="5"/>
+  <circle cx="495" cy="180" r="44" fill="#c7d5d9" stroke="#173b55" stroke-width="5"/>
+</svg>

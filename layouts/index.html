@@ -2,5 +2,26 @@
   <section class="page-header">
     <h1>{{ site.Title }}</h1>
     <p>{{ site.Params.description }}</p>
+    {{ with site.GetPage "a-propos" }}<p><a href="{{ .RelPermalink }}">{{ i18n "presentation" }}</a></p>{{ end }}
+  </section>
+  <section aria-labelledby="recentes">
+    <h2 id="recentes">{{ i18n "latestPieces" }}</h2>
+    {{ $pieces := sort (where site.RegularPages "Section" "pieces") "Date" "desc" }}
+    <ol class="piece-list">
+      {{ range first 6 $pieces }}<li>{{ partial "piece-card.html" . }}</li>{{ end }}
+    </ol>
+  </section>
+  {{ $briefs := where (where site.RegularPages "Section" "pieces") "Params.type" "breve" }}
+  {{ with first 1 (shuffle $briefs) }}
+    <section aria-labelledby="fragment-au-hasard">
+      <h2 id="fragment-au-hasard">{{ i18n "randomFragment" }}</h2>
+      {{ range . }}{{ partial "piece-card.html" . }}{{ end }}
+    </section>
+  {{ end }}
+  <section aria-labelledby="themes-choisis">
+    <h2 id="themes-choisis">{{ i18n "themes" }}</h2>
+    <ul class="tag-list">
+      {{ range first 6 (site.Taxonomies.themes.ByCount) }}<li><a href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }}</a></li>{{ end }}
+    </ul>
   </section>
 {{ end }}

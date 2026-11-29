@@ -1,0 +1,13 @@
+{{ define "main" }}
+  <header class="page-header">
+    <h1>{{ .Title }}</h1>
+    {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+  </header>
+  {{ $pieces := where site.RegularPages "Section" "pieces" }}
+  {{ $pieces = where $pieces "Params.type" .Params.typeFilter }}
+  <ol class="piece-list">
+    {{ range sort $pieces "Date" "desc" }}
+      <li>{{ partial "piece-card.html" . }}</li>
+    {{ end }}
+  </ol>
+{{ end }}

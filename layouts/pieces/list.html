@@ -1,0 +1,11 @@
+{{ define "main" }}
+  <header class="page-header">
+    <h1>{{ .Title }}</h1>
+    {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+  </header>
+  <ol class="piece-list">
+    {{ range sort .Pages "Date" "desc" }}
+      <li>{{ partial "piece-card.html" . }}</li>
+    {{ end }}
+  </ol>
+{{ end }}

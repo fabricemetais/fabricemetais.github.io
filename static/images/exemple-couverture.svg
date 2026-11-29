@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Image d'exemple</title>
+  <desc id="desc">Deux lignes courbes qui se rapprochent sans se rejoindre.</desc>
+  <rect width="640" height="360" fill="#eee9df"/>
+  <path d="M90 275C190 245 215 110 320 92M550 275C450 245 425 110 320 92" fill="none" stroke="#173b55" stroke-width="8"/>
+</svg>

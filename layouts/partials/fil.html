@@ -1,0 +1,6 @@
+{{ $typeKey := printf "type%s" (title .Params.type) }}
+<span>{{ i18n $typeKey }}</span>
+{{ with .GetTerms "themes" }}
+  <span aria-hidden="true">·</span>
+  <span>{{ range $index, $theme := . }}{{ if $index }}, {{ end }}<a href="{{ $theme.RelPermalink }}">{{ $theme.LinkTitle }}</a>{{ end }}</span>
+{{ end }}

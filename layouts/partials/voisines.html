@@ -1,0 +1,24 @@
+{{ $related := first 4 (where (site.RegularPages.Related .) "Section" "pieces") }}
+{{ with $related }}
+  <section class="prose" aria-labelledby="autre-chemin">
+    <h2 id="autre-chemin">{{ i18n "otherPath" }}</h2>
+    <ul class="piece-list">
+      {{ range . }}<li>{{ partial "piece-card.html" . }}</li>{{ end }}
+    </ul>
+  </section>
+{{ end }}
+{{ with .Params.voir_aussi }}
+  <section aria-labelledby="pieces-citees">
+    <h2 id="pieces-citees">{{ i18n "seeAlso" }}</h2>
+    <ul>
+      {{ range . }}
+        {{ $key := . }}
+        {{ with where site.RegularPages "Params.translationKey" $key }}
+          {{ range first 1 . }}<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>{{ end }}
+        {{ else }}
+          {{ errorf "La pièce %q référence une translationKey inconnue : %s" $.File.Path $key }}
+        {{ end }}
+      {{ end }}
+    </ul>
+  </section>
+{{ end }}

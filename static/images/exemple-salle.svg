@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Salle d'exposition d'exemple</title>
+  <desc id="desc">Une salle claire avec une installation au centre.</desc>
+  <rect width="640" height="360" fill="#eee9df"/>
+  <path d="M70 290V90l250-55 250 55v200" fill="#faf8f3" stroke="#173b55" stroke-width="5"/>
+  <path d="M320 75v215m-65-110h130" stroke="#8c5946" stroke-width="9"/>
+</svg>
