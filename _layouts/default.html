@@ -13,8 +13,8 @@
   </head>
   <body>
     <header class="site-header">
-      <a class="site-header__brand" href="{% if lang == 'en' %}{{ '/en/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}" aria-label="{% if lang == 'en' %}{{ site.author.name | escape }} home{% else %}Accueil de {{ site.author.name | escape }}{% endif %}">
-        {{ site.author.name | escape }}<span aria-hidden="true">.</span>
+      <a class="site-header__brand" href="{% if lang == 'en' %}{{ '/en/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}" aria-label="{% if lang == 'en' %}{{ site.title | escape }} home{% else %}Accueil : {{ site.title | escape }}{% endif %}">
+        {{ site.title | escape }}<span aria-hidden="true">.</span>
       </a>
       <div class="site-header__tools">
         <nav class="site-nav" aria-label="{% if lang == 'en' %}Main navigation{% else %}Navigation principale{% endif %}">
@@ -38,7 +38,7 @@
     </main>
 
     <footer class="site-footer">
-      <span>© {{ "now" | date: "%Y" }} {{ site.author.name | escape }}</span>
+      <span>{{ site.title | escape }} · {% if lang == "en" %}Research by{% else %}Une recherche de{% endif %} {{ site.author.name | escape }}</span>
       <a href="mailto:{{ site.author.email }}">{% if lang == "en" %}Say hello{% else %}M’écrire{% endif %} <span aria-hidden="true">↗</span></a>
     </footer>
   </body>

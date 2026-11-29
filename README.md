@@ -1,6 +1,6 @@
-# Jekyll portfolio
+# Jekyll site for amour vécu
 
-A lightweight, responsive portfolio built with Jekyll and plain CSS.
+A lightweight, responsive research site built with Jekyll and plain CSS.
 
 ## Customize
 

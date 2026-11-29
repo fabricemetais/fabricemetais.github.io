@@ -1,5 +1,5 @@
 title: amour vécu
-description: Une philosophie du rapport à l'autre
+description: Une recherche sur le sens de l'amour dans l'expérience vécue.
 url: ""
 baseurl: ""
 timezone: UTC
@@ -8,12 +8,12 @@ permalink: pretty
 
 author:
   name: Fabrice Métais
-  headline: Idées, gestes et expérimentations sur l'amour et l'expérience vécue.
-  headline_en: Ideas, gestures, and experiments in love and lived experience.
+  headline: Une recherche sur le sens de l'amour dans l'expérience vécue.
+  headline_en: Research into the meaning of love in lived experience.
   bio: >-
-    Formé à l'ingénierie puis à la philosophie (phénoménologie, Lévinas), je développe une pratique artistique, avec des performances, des installations interactives et des pièces sonores, pour explorer le sens de l'amour dans l'expérience vécue. Je poursuis aujourd'hui une description du monde vécu comme révélateur d'altérité.
+    À partir de la phénoménologie et de la pensée de Lévinas, « amour vécu » explore le sens de l'amour tel qu'il se donne dans l'expérience. Performances, installations interactives et pièces sonores ouvrent différentes voies d'exploration. La recherche s'attache à décrire le monde vécu comme lieu de rencontre avec l'altérité.
   bio_en: >-
-    Trained in engineering and later in philosophy (phenomenology, Levinas), I develop an artistic practice through performances, interactive installations, and sound works to explore the meaning of love in lived experience. I am currently pursuing a description of the lifeworld as a revelation of otherness.
+    Drawing on phenomenology and the thought of Emmanuel Levinas, amour vécu explores the meaning of love as it is experienced. Performances, interactive installations, and sound works open different paths of inquiry. The research describes the lifeworld as a place of encounter with otherness.
   email: fmetais@gmail.com
 
 exclude:
