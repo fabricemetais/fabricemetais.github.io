@@ -1,5 +1,5 @@
-title: Your Name — Portfolio
-description: A personal portfolio showcasing selected work and ideas.
+title: amour vécu
+description: Une philosophie du rapport à l'autre
 url: ""
 baseurl: ""
 timezone: UTC
@@ -7,13 +7,11 @@ markdown: kramdown
 permalink: pretty
 
 author:
-  name: Your Name
-  headline: I’m a creative professional who turns thoughtful ideas into useful things.
+  name: Fabrice Métais
+  headline: Idées, gestes et expérimentations sur l'amour et l'expérience vécue.
   bio: >-
-    I enjoy solving meaningful problems and making clear, considered work.
-    This is your space to share a little about who you are, what you do, and
-    what you care about. Update this introduction in _config.yml.
-  email: hello@example.com
+    Formé à l'ingénierie puis à la philosophie (phénoménologie, Lévinas), je développe une pratique artistique, avec des performances, des installations interactives et des pièces sonores, pour explorer le sens de l'amour dans l'expérience vécue. Je poursuis aujourd'hui une description du monde vécu comme révélateur d'altérité.
+  email: fmetais@gmail.com
 
 exclude:
   - Gemfile
