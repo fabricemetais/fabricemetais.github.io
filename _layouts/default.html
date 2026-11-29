@@ -1,10 +1,11 @@
 <!doctype html>
-<html lang="fr">
+{% assign lang = page.lang | default: "fr" %}
+<html lang="{{ lang }}">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="{{ page.description | default: site.description | escape }}">
-    <title>{% if page.title and page.title != "Accueil" %}{{ page.title | escape }} — {% endif %}{{ site.title | escape }}</title>
+    <title>{% if page.title and page.title != "Accueil" and page.title != "Home" %}{{ page.title | escape }} — {% endif %}{{ site.title | escape }}</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -12,14 +13,24 @@
   </head>
   <body>
     <header class="site-header">
-      <a class="site-header__brand" href="{{ '/' | relative_url }}" aria-label="Accueil de {{ site.author.name | escape }}">
+      <a class="site-header__brand" href="{% if lang == 'en' %}{{ '/en/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}" aria-label="{% if lang == 'en' %}{{ site.author.name | escape }} home{% else %}Accueil de {{ site.author.name | escape }}{% endif %}">
         {{ site.author.name | escape }}<span aria-hidden="true">.</span>
       </a>
-      <nav class="site-nav" aria-label="Navigation principale">
-        {% for item in site.data.navigation %}
-          <a href="{{ item.url | relative_url }}">{{ item.label }}</a>
-        {% endfor %}
-      </nav>
+      <div class="site-header__tools">
+        <nav class="site-nav" aria-label="{% if lang == 'en' %}Main navigation{% else %}Navigation principale{% endif %}">
+          {% assign navigation = site.data.navigation %}
+          {% if lang == "en" %}
+            {% assign navigation = site.data.navigation_en %}
+          {% endif %}
+          {% for item in navigation %}
+            <a href="{{ item.url | relative_url }}">{{ item.label }}</a>
+          {% endfor %}
+        </nav>
+        <nav class="language-switch" aria-label="{% if lang == 'en' %}Language{% else %}Langue{% endif %}">
+          <a href="{{ '/' | relative_url }}" lang="fr"{% if lang == "fr" %} aria-current="page"{% endif %}>FR</a>
+          <a href="{{ '/en/' | relative_url }}" lang="en"{% if lang == "en" %} aria-current="page"{% endif %}>EN</a>
+        </nav>
+      </div>
     </header>
 
     <main>
@@ -28,7 +39,7 @@
 
     <footer class="site-footer">
       <span>© {{ "now" | date: "%Y" }} {{ site.author.name | escape }}</span>
-      <a href="mailto:{{ site.author.email }}">M’écrire <span aria-hidden="true">↗</span></a>
+      <a href="mailto:{{ site.author.email }}">{% if lang == "en" %}Say hello{% else %}M’écrire{% endif %} <span aria-hidden="true">↗</span></a>
     </footer>
   </body>
 </html>

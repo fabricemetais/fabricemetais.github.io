@@ -9,8 +9,11 @@ permalink: pretty
 author:
   name: Fabrice Métais
   headline: Idées, gestes et expérimentations sur l'amour et l'expérience vécue.
+  headline_en: Ideas, gestures, and experiments in love and lived experience.
   bio: >-
     Formé à l'ingénierie puis à la philosophie (phénoménologie, Lévinas), je développe une pratique artistique, avec des performances, des installations interactives et des pièces sonores, pour explorer le sens de l'amour dans l'expérience vécue. Je poursuis aujourd'hui une description du monde vécu comme révélateur d'altérité.
+  bio_en: >-
+    Trained in engineering and later in philosophy (phenomenology, Levinas), I develop an artistic practice through performances, interactive installations, and sound works to explore the meaning of love in lived experience. I am currently pursuing a description of the lifeworld as a revelation of otherness.
   email: fmetais@gmail.com
 
 exclude:
