@@ -1,0 +1,37 @@
+{{ define "main" }}
+  <header class="page-header">
+    <h1>{{ .Title }}</h1>
+    <div class="prose">{{ .Content }}</div>
+  </header>
+  {{ $sorted := slice }}
+  {{ range hugo.Data.biblio }}
+    {{ $author := "" }}
+    {{ with .author }}
+      {{ $first := index . 0 }}
+      {{ $author = printf "%s, %s" (index $first "family") (index $first "given") }}
+    {{ end }}
+    {{ $sorted = append (dict "sortKey" (lower $author) "reference" .) $sorted }}
+  {{ end }}
+  <ol class="bibliography">
+    {{ range sort $sorted "sortKey" }}
+      {{ $reference := .reference }}
+      <li id="{{ $reference.id }}">
+        <p>
+          {{ range $index, $author := $reference.author }}{{ if $index }}, {{ end }}{{ $author.family }}, {{ $author.given }}{{ end }}.
+          <cite>{{ $reference.title }}</cite>.
+          {{ with index $reference "publisher-place" }}{{ . }} : {{ end }}{{ with $reference.publisher }}{{ . }}, {{ end }}
+          {{ with $reference.issued }}{{ index (index (index . "date-parts") 0) 0 }}.{{ end }}
+        </p>
+        {{ $referenceID := $reference.id }}
+        {{ $citing := slice }}
+        {{ range where site.RegularPages "Section" "pieces" }}
+          {{ if in .Params.cite $referenceID }}{{ $citing = append . $citing }}{{ end }}
+        {{ end }}
+        {{ with $citing }}
+          <h2>{{ i18n "citedBy" }}</h2>
+          <ul>{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>{{ end }}</ul>
+        {{ end }}
+      </li>
+    {{ end }}
+  </ol>
+{{ end }}

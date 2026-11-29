@@ -1,0 +1,32 @@
+[
+  {
+    "id": "levinas1961",
+    "type": "book",
+    "author": [{"family": "Lévinas", "given": "Emmanuel"}],
+    "title": "Totalité et Infini : essai sur l'extériorité",
+    "publisher": "Martinus Nijhoff",
+    "publisher-place": "La Haye",
+    "issued": {"date-parts": [[1961]]},
+    "language": "fr"
+  },
+  {
+    "id": "merleau-ponty1945",
+    "type": "book",
+    "author": [{"family": "Merleau-Ponty", "given": "Maurice"}],
+    "title": "Phénoménologie de la perception",
+    "publisher": "Gallimard",
+    "publisher-place": "Paris",
+    "issued": {"date-parts": [[1945]]},
+    "language": "fr"
+  },
+  {
+    "id": "chrétien1992",
+    "type": "book",
+    "author": [{"family": "Chrétien", "given": "Jean-Louis"}],
+    "title": "L'Appel et la réponse",
+    "publisher": "Les Éditions de Minuit",
+    "publisher-place": "Paris",
+    "issued": {"date-parts": [[1992]]},
+    "language": "fr"
+  }
+]
