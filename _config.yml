@@ -1,0 +1,21 @@
+title: Your Name — Portfolio
+description: A personal portfolio showcasing selected work and ideas.
+url: ""
+baseurl: ""
+timezone: UTC
+markdown: kramdown
+permalink: pretty
+
+author:
+  name: Your Name
+  headline: I’m a creative professional who turns thoughtful ideas into useful things.
+  bio: >-
+    I enjoy solving meaningful problems and making clear, considered work.
+    This is your space to share a little about who you are, what you do, and
+    what you care about. Update this introduction in _config.yml.
+  email: hello@example.com
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
