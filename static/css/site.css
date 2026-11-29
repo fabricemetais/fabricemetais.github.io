@@ -58,7 +58,7 @@ a:focus-visible { outline: 0.2rem solid currentColor; outline-offset: 0.2rem; }
 main { min-height: 55vh; padding-block: 2rem; }
 .page-header { margin-block-end: 2rem; }
 .page-header h1, .prose h1 { line-height: 1.2; }
-.prose { max-width: 42rem; }
+.prose { max-width: 65ch; }
 .prose img, .prose video { max-width: 100%; height: auto; }
 .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1rem; margin-block: 1.5rem; }
 .gallery figure { margin: 0; }

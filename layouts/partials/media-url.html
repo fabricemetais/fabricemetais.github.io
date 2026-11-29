@@ -1,6 +1,9 @@
 {{- $source := . -}}
-{{- if or (hasPrefix $source "https://") (hasPrefix $source "http://") (hasPrefix $source "/") -}}
+{{- if or (hasPrefix $source "https://") (hasPrefix $source "http://") -}}
   {{- return $source -}}
+{{- end -}}
+{{- if hasPrefix $source "/" -}}
+  {{- return relURL (strings.TrimLeft "/" $source) -}}
 {{- end -}}
 {{- $base := strings.TrimRight "/" (site.Params.mediaURL | default "") -}}
 {{- return printf "%s/%s" $base (strings.TrimLeft "/" $source) -}}
