@@ -1,6 +1,8 @@
 <header class="site-header">
-  <p class="site-title"><a href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a></p>
-  <p class="site-description">{{ site.Params.description }}</p>
+  <div class="site-brand">
+    <p class="site-title"><a href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a></p>
+    <p class="site-description">{{ site.Params.description }}</p>
+  </div>
   <div class="language-switch">
     <span>{{ i18n "language" }} :</span>
     {{ with .Translations }}

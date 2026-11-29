@@ -76,6 +76,8 @@ other = "Brève"
 other = "Lire la pièce"
 [place]
 other = "Lieu"
+[pieceDetails]
+other = "Détails de la pièce"
 [dates]
 other = "Dates"
 [backToTop]

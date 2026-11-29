@@ -1,22 +1,3 @@
 {{ define "main" }}
-  {{ $kind := .Params.type | default "texte" }}
-  <article class="piece piece--{{ $kind }}">
-    <header class="piece-header {{ if eq $kind "texte" }}prose{{ end }}">
-      <p class="piece-meta">{{ partial "fil.html" (dict "page" . "linkThemes" true) }} · <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time></p>
-      <h1>{{ .Title }}</h1>
-      {{ if eq $kind "exposition" }}
-        {{ with .Params.lieu }}<p><strong>{{ i18n "place" }} :</strong> {{ . }}</p>{{ end }}
-        {{ with .Params.dates }}<p><strong>{{ i18n "dates" }} :</strong> {{ . }}</p>{{ end }}
-      {{ end }}
-      {{ with .Params.image }}
-        {{ if not $.Params.imageAlt }}{{ errorf "Une image de couverture exige imageAlt non vide (fichier : %s)." $.File.Path }}{{ end }}
-        <img src="{{ . | relURL }}" alt="{{ $.Params.imageAlt }}" loading="lazy">
-      {{ end }}
-    </header>
-    <div class="{{ if or (eq $kind "texte") (eq $kind "exposition") }}prose{{ else }}piece-body{{ end }}">
-      {{ .Content }}
-    </div>
-    {{ partial "voisines.html" . }}
-    {{ partial "precedent-suivant.html" . }}
-  </article>
+  {{ partial "piece-single.html" . }}
 {{ end }}

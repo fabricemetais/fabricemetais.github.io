@@ -1,12 +1,29 @@
 <nav class="site-nav" aria-label="{{ i18n "menu" }}">
+  {{ $page := . }}
+  {{ $textsURL := "textes/" | relLangURL }}
+  {{ $exhibitionsURL := "expositions/" | relLangURL }}
+  {{ $gesturesURL := "gestes/" | relLangURL }}
+  {{ $themesURL := "themes/" | relLangURL }}
+  {{ $bibliographyURL := "bibliographie/" | relLangURL }}
+  {{ $pathsURL := "parcours/" | relLangURL }}
+  {{ $aboutURL := "a-propos/" | relLangURL }}
+  {{ $randomURL := "hasard/" | relLangURL }}
+  {{ $isTexts := or (eq $page.RelPermalink $textsURL) (and (eq $page.Section "pieces") (eq $page.Params.type "texte")) }}
+  {{ $isExhibitions := or (eq $page.RelPermalink $exhibitionsURL) (and (eq $page.Section "pieces") (eq $page.Params.type "exposition")) }}
+  {{ $isGestures := or (eq $page.RelPermalink $gesturesURL) (and (eq $page.Section "pieces") (eq $page.Params.type "geste")) }}
+  {{ $isThemes := or (eq $page.RelPermalink $themesURL) (or (eq $page.Kind "taxonomy") (eq $page.Kind "term")) }}
+  {{ $isBibliography := or (eq $page.RelPermalink $bibliographyURL) (eq $page.Layout "biblio") }}
+  {{ $isPaths := or (eq $page.RelPermalink $pathsURL) (eq $page.Section "parcours") }}
+  {{ $isAbout := or (eq $page.RelPermalink $aboutURL) (eq $page.TranslationKey "a-propos") }}
+  {{ $isRandom := or (eq $page.RelPermalink $randomURL) (eq $page.Layout "hasard") }}
   <ul>
-    <li><a href="{{ "textes/" | relLangURL }}">{{ i18n "navTexts" }}</a></li>
-    <li><a href="{{ "expositions/" | relLangURL }}">{{ i18n "navExhibitions" }}</a></li>
-    <li><a href="{{ "gestes/" | relLangURL }}">{{ i18n "navGestures" }}</a></li>
-    <li><a href="{{ "themes/" | relLangURL }}">{{ i18n "navThemes" }}</a></li>
-    <li><a href="{{ "bibliographie/" | relLangURL }}">{{ i18n "navBibliography" }}</a></li>
-    <li><a href="{{ "parcours/" | relLangURL }}">{{ i18n "navPaths" }}</a></li>
-    <li><a href="{{ "a-propos/" | relLangURL }}">{{ i18n "navAbout" }}</a></li>
-    <li><a href="{{ "hasard/" | relLangURL }}">{{ i18n "navRandom" }}</a></li>
+    <li><a href="{{ $textsURL }}"{{ if $isTexts }} aria-current="page"{{ end }}>{{ i18n "navTexts" }}</a></li>
+    <li><a href="{{ $exhibitionsURL }}"{{ if $isExhibitions }} aria-current="page"{{ end }}>{{ i18n "navExhibitions" }}</a></li>
+    <li><a href="{{ $gesturesURL }}"{{ if $isGestures }} aria-current="page"{{ end }}>{{ i18n "navGestures" }}</a></li>
+    <li><a href="{{ $themesURL }}"{{ if $isThemes }} aria-current="page"{{ end }}>{{ i18n "navThemes" }}</a></li>
+    <li><a href="{{ $bibliographyURL }}"{{ if $isBibliography }} aria-current="page"{{ end }}>{{ i18n "navBibliography" }}</a></li>
+    <li><a href="{{ $pathsURL }}"{{ if $isPaths }} aria-current="page"{{ end }}>{{ i18n "navPaths" }}</a></li>
+    <li><a href="{{ $aboutURL }}"{{ if $isAbout }} aria-current="page"{{ end }}>{{ i18n "navAbout" }}</a></li>
+    <li><a href="{{ $randomURL }}"{{ if $isRandom }} aria-current="page"{{ end }}>{{ i18n "navRandom" }}</a></li>
   </ul>
 </nav>

@@ -1,6 +1,6 @@
 baseURL = "https://fabricemetais.github.io/"
 removePathAccents = true
-title = "L'amour et l'altérité — EXEMPLE"
+title = "L’amour et l’altérité — EXEMPLE"
 defaultContentLanguage = "fr"
 defaultContentLanguageInSubdir = false
 enableRobotsTXT = true
@@ -17,7 +17,7 @@ enableGitInfo = false
     locale = "fr"
     label = "Français"
     weight = 1
-    title = "L'amour et l'altérité — EXEMPLE"
+    title = "L’amour et l’altérité — EXEMPLE"
     [languages.fr.permalinks]
       pieces = "/p/:slug/"
   [languages.en]

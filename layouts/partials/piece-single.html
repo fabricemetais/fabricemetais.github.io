@@ -1,0 +1,25 @@
+{{ $kind := .Params.type | default "texte" }}
+<article class="piece-layout piece--{{ $kind }}">
+  <aside class="piece-sidebar" aria-label="{{ i18n "pieceDetails" }}">
+    <p class="piece-meta">{{ partial "fil.html" (dict "page" . "linkThemes" true) }}</p>
+    <p class="piece-meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time></p>
+    {{ if eq $kind "exposition" }}
+      {{ with .Params.lieu }}<p><strong>{{ i18n "place" }} :</strong> {{ . }}</p>{{ end }}
+      {{ with .Params.dates }}<p><strong>{{ i18n "dates" }} :</strong> {{ . }}</p>{{ end }}
+    {{ end }}
+  </aside>
+  <div class="piece-main">
+    <header class="piece-header">
+      <h1>{{ .Title }}</h1>
+      {{ with .Params.image }}
+        {{ if not $.Params.imageAlt }}{{ errorf "Une image de couverture exige imageAlt non vide (fichier : %s)." $.File.Path }}{{ end }}
+        <img src="{{ . | relURL }}" alt="{{ $.Params.imageAlt }}" loading="lazy">
+      {{ end }}
+    </header>
+    <div class="piece-content {{ if or (eq $kind "texte") (eq $kind "exposition") }}prose{{ else }}piece-body{{ end }}">
+      {{ .Content }}
+    </div>
+    {{ partial "voisines.html" . }}
+    {{ partial "precedent-suivant.html" . }}
+  </div>
+</article>
