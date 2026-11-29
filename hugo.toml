@@ -1,0 +1,47 @@
+baseURL = "https://example.org/"
+title = "L'amour et l'altérité — EXEMPLE"
+defaultContentLanguage = "fr"
+defaultContentLanguageInSubdir = false
+enableRobotsTXT = true
+enableGitInfo = false
+
+[taxonomies]
+  theme = "themes"
+
+[permalinks]
+  pieces = "/p/:slug/"
+
+[languages]
+  [languages.fr]
+    locale = "fr"
+    label = "Français"
+    weight = 1
+    title = "L'amour et l'altérité — EXEMPLE"
+    [languages.fr.permalinks]
+      pieces = "/p/:slug/"
+  [languages.en]
+    locale = "en"
+    label = "English"
+    weight = 2
+    title = "Love and Otherness — EXAMPLE"
+    [languages.en.permalinks]
+      pieces = "/en/p/:slug/"
+
+[params]
+  mediaURL = "https://media.example.org"
+  description = "Philosophie, art et expérience vécue — EXEMPLE"
+
+[related]
+  includeNewer = true
+  threshold = 1
+  toLower = true
+  [[related.indices]]
+    name = "themes"
+    weight = 100
+  [[related.indices]]
+    name = "date"
+    weight = 10
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]

@@ -1,0 +1,80 @@
+[skipToContent]
+other = "Aller au contenu"
+[navTexts]
+other = "Textes"
+[navExhibitions]
+other = "Expositions"
+[navGestures]
+other = "Gestes"
+[navThemes]
+other = "Thèmes"
+[navBibliography]
+other = "Bibliographie"
+[navPaths]
+other = "Parcours"
+[navAbout]
+other = "À propos"
+[navRandom]
+other = "Au hasard"
+[language]
+other = "Langue"
+[home]
+other = "Accueil"
+[latestPieces]
+other = "Pièces récentes"
+[randomFragment]
+other = "Fragment au hasard"
+[presentation]
+other = "Présentation"
+[otherPath]
+other = "Autre chemin"
+[seeAlso]
+other = "Pièces citées"
+[previous]
+other = "Précédent"
+[next]
+other = "Suivant"
+[themes]
+other = "Thèmes"
+[allPieces]
+other = "Toutes les pièces"
+[transcript]
+other = "Transcription"
+[duration]
+other = "Durée"
+[videoFallback]
+other = "Lire la vidéo"
+[randomFallback]
+other = "Choisir une pièce dans la liste"
+[randomError]
+other = "Aucune pièce publiée pour le moment."
+[notFound]
+other = "Cette page n'existe pas."
+[bibliography]
+other = "Bibliographie"
+[citedBy]
+other = "Pièces qui citent cette référence"
+[unknownReference]
+other = "Référence inconnue"
+[unknownPiece]
+other = "Pièce introuvable"
+[typeTexte]
+other = "Texte"
+[typeExposition]
+other = "Exposition"
+[typeGeste]
+other = "Geste"
+[typeBreve]
+other = "Brève"
+[readMore]
+other = "Lire la pièce"
+[place]
+other = "Lieu"
+[dates]
+other = "Dates"
+[backToTop]
+other = "Retour en haut"
+[menu]
+other = "Navigation"
+[atRandom]
+other = "Une pièce au hasard"

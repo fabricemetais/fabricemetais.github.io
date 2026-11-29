@@ -1,0 +1,80 @@
+[skipToContent]
+other = "Skip to content"
+[navTexts]
+other = "Texts"
+[navExhibitions]
+other = "Exhibitions"
+[navGestures]
+other = "Gestures"
+[navThemes]
+other = "Themes"
+[navBibliography]
+other = "Bibliography"
+[navPaths]
+other = "Paths"
+[navAbout]
+other = "About"
+[navRandom]
+other = "At random"
+[language]
+other = "Language"
+[home]
+other = "Home"
+[latestPieces]
+other = "Recent pieces"
+[randomFragment]
+other = "Random fragment"
+[presentation]
+other = "About this site"
+[otherPath]
+other = "Another path"
+[seeAlso]
+other = "Pieces mentioned"
+[previous]
+other = "Previous"
+[next]
+other = "Next"
+[themes]
+other = "Themes"
+[allPieces]
+other = "All pieces"
+[transcript]
+other = "Transcript"
+[duration]
+other = "Duration"
+[videoFallback]
+other = "Watch the video"
+[randomFallback]
+other = "Choose a piece from the list"
+[randomError]
+other = "No published pieces yet."
+[notFound]
+other = "This page does not exist."
+[bibliography]
+other = "Bibliography"
+[citedBy]
+other = "Pieces citing this reference"
+[unknownReference]
+other = "Unknown reference"
+[unknownPiece]
+other = "Piece not found"
+[typeTexte]
+other = "Text"
+[typeExposition]
+other = "Exhibition"
+[typeGeste]
+other = "Gesture"
+[typeBreve]
+other = "Brief"
+[readMore]
+other = "Read the piece"
+[place]
+other = "Place"
+[dates]
+other = "Dates"
+[backToTop]
+other = "Back to top"
+[menu]
+other = "Navigation"
+[atRandom]
+other = "A piece at random"
