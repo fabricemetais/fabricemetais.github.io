@@ -1,1 +1,13 @@
-[]
+- name: "Nom du projet"
+  category: "Installation"
+  year: 2026
+  description: >Une très belle pièce, bravo bravo, à propos de l'amour vécu.
+    Une courte présentation du projet.
+  url: "https://example.com"
+
+- name: "Nom du projet2"
+  category: "Performance"
+  year: 2026
+  description: >Encore un magnifique travail, encore bravo.
+    Une courte présentation du projet.
+  url: "https://example.com"
