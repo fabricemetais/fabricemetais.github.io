@@ -1,6 +1,7 @@
 ---
 title: "EXEMPLE — Ce qui reste dans la salle"
 translationKey: expo-2013-marseille
+slug: expo-2013-marseille
 type: exposition
 date: 2013-09-21
 themes: [altérité, visage, présence]

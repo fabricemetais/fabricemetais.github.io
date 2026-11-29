@@ -1,6 +1,7 @@
 ---
 title: "EXAMPLE — Touching Without Grasping"
 translationKey: toucher-sans-saisir
+slug: toucher-sans-saisir
 type: texte
 date: 2013-06-17
 themes: [otherness, touch, face]

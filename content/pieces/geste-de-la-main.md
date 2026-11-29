@@ -1,6 +1,7 @@
 ---
 title: "EXEMPLE — Geste de la main"
 translationKey: geste-de-la-main
+slug: geste-de-la-main
 type: geste
 date: 2014-02-11
 themes: [toucher, présence, altérité]

@@ -25,7 +25,7 @@ enableGitInfo = false
     weight = 2
     title = "Love and Otherness — EXAMPLE"
     [languages.en.permalinks]
-      pieces = "/en/p/:slug/"
+      pieces = "/p/:slug/"
 
 [params]
   mediaURL = "https://media.example.org"

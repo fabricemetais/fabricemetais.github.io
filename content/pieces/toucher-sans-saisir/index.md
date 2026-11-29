@@ -1,6 +1,7 @@
 ---
 title: "EXEMPLE — Toucher sans saisir"
 translationKey: toucher-sans-saisir
+slug: toucher-sans-saisir
 type: texte
 date: 2013-06-17
 themes: [altérité, toucher, visage]
