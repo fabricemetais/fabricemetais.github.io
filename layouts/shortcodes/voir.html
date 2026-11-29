@@ -4,7 +4,7 @@
   {{- $target = . -}}
 {{- end -}}
 {{- if not $target -}}
-  {{- range site.Sites -}}
+  {{- range hugo.Sites -}}
     {{- range where .RegularPages "Params.translationKey" $key -}}
       {{- $target = . -}}
     {{- end -}}

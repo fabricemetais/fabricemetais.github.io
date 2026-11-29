@@ -1,0 +1,29 @@
+{{ define "main" }}
+  <article>
+    <header class="page-header"><h1>{{ .Title }}</h1></header>
+    <div class="prose">{{ .Content }}</div>
+    {{ with .Params.pieces }}
+      <ol class="piece-list path-pieces">
+        {{ range . }}
+          {{ $key := . }}
+          {{ $target := false }}
+          {{ with where site.RegularPages "Params.translationKey" $key }}
+            {{ $target = index . 0 }}
+          {{ end }}
+          {{ if not $target }}
+            {{ range hugo.Sites }}
+              {{ with where .RegularPages "Params.translationKey" $key }}
+                {{ $target = index . 0 }}
+              {{ end }}
+            {{ end }}
+          {{ end }}
+          {{ with $target }}
+            <li>{{ partial "piece-card.html" . }}</li>
+          {{ else }}
+            {{ errorf "Le parcours %q référence une translationKey inconnue : %s" $.File.Path $key }}
+          {{ end }}
+        {{ end }}
+      </ol>
+    {{ end }}
+  </article>
+{{ end }}

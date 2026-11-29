@@ -84,3 +84,5 @@ other = "Back to top"
 other = "Navigation"
 [atRandom]
 other = "A piece at random"
+[randomRedirect]
+other = "A piece will be chosen at random from the published pieces."

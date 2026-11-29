@@ -1,0 +1,14 @@
+{{ define "main" }}
+  <section class="page-header">
+    <h1>{{ i18n "notFound" }}</h1>
+    <h2>{{ i18n "atRandom" }}</h2>
+  </section>
+  {{ $pieces := where site.RegularPages "Section" "pieces" }}
+  {{ with first 3 (shuffle $pieces) }}
+    <ul class="piece-list">
+      {{ range . }}<li>{{ partial "piece-card.html" . }}</li>{{ end }}
+    </ul>
+  {{ else }}
+    <p>{{ i18n "randomError" }}</p>
+  {{ end }}
+{{ end }}

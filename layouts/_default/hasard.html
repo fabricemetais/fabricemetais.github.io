@@ -1,0 +1,24 @@
+{{ define "main" }}
+  {{ $pieces := where site.RegularPages "Section" "pieces" }}
+  <section class="page-header">
+    <h1>{{ .Title }}</h1>
+    <p>{{ i18n "randomRedirect" }}</p>
+    <p>{{ i18n "randomFallback" }} : <a href="{{ "pieces/" | relLangURL }}">{{ i18n "allPieces" }}</a></p>
+  </section>
+  {{ with $pieces }}
+    <ul id="random-targets" hidden>
+      {{ range . }}<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>{{ end }}
+    </ul>
+    <script>
+      (() => {
+        const links = document.querySelectorAll("#random-targets a");
+        if (links.length) {
+          const target = links[Math.floor(Math.random() * links.length)];
+          window.location.replace(target.href);
+        }
+      })();
+    </script>
+  {{ else }}
+    <p>{{ i18n "randomError" }}</p>
+  {{ end }}
+{{ end }}

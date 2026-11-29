@@ -84,3 +84,5 @@ other = "Retour en haut"
 other = "Navigation"
 [atRandom]
 other = "Une pièce au hasard"
+[randomRedirect]
+other = "Choisissez une pièce au hasard parmi les pièces publiées."
