@@ -1,0 +1,12 @@
+<header class="site-header">
+  <p class="site-title"><a href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a></p>
+  <p class="site-description">{{ site.Params.description }}</p>
+  <div class="language-switch">
+    <span>{{ i18n "language" }} :</span>
+    {{ with .Translations }}
+      {{ range . }}<a href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}">{{ .Language.Label }}</a>{{ end }}
+    {{ else }}
+      {{ if eq site.Language.Lang "fr" }}<a href="{{ "/en/" | relURL }}" hreflang="en">English</a>{{ else }}<a href="{{ "/" | relURL }}" hreflang="fr">Français</a>{{ end }}
+    {{ end }}
+  </div>
+</header>

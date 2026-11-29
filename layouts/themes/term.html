@@ -1,0 +1,8 @@
+{{ define "main" }}
+  <header class="page-header"><h1>{{ .Title }}</h1></header>
+  <ul class="piece-list">
+    {{ range .Pages.ByDate.Reverse }}
+      <li><article><h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>{{ with .Params.resume }}<p>{{ . }}</p>{{ end }}</article></li>
+    {{ end }}
+  </ul>
+{{ end }}
