@@ -1,4 +1,5 @@
 baseURL = "https://fabricemetais.github.io/"
+removePathAccents = true
 title = "L'amour et l'altérité — EXEMPLE"
 defaultContentLanguage = "fr"
 defaultContentLanguageInSubdir = false

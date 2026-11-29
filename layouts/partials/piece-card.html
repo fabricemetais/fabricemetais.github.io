@@ -1,10 +1,9 @@
 <article class="piece-card">
-  <p class="piece-meta">{{ partial "fil.html" . }} · <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time></p>
-  <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
+  <p class="piece-meta">{{ partial "fil.html" (dict "page" . "linkThemes" false) }} · <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time></p>
+  <h3><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h3>
   {{ with .Params.image }}
     {{ if not $.Params.imageAlt }}{{ errorf "Une image de couverture exige imageAlt non vide (fichier : %s)." $.File.Path }}{{ end }}
-    <a href="{{ $.RelPermalink }}"><img src="{{ . | relURL }}" alt="{{ $.Params.imageAlt }}" loading="lazy"></a>
+    <img src="{{ . | relURL }}" alt="{{ $.Params.imageAlt }}" loading="lazy">
   {{ end }}
   {{ with .Params.resume }}<p>{{ . }}</p>{{ end }}
-  <a href="{{ .RelPermalink }}">{{ i18n "readMore" }} <span class="visually-hidden">: {{ .LinkTitle }}</span></a>
 </article>

@@ -1,6 +1,13 @@
-{{ $typeKey := printf "type%s" (title .Params.type) }}
+{{ $page := .page }}
+{{ $linkThemes := .linkThemes }}
+{{ $typeKey := printf "type%s" (title $page.Params.type) }}
 <span>{{ i18n $typeKey }}</span>
-{{ with .GetTerms "themes" }}
+{{ with $page.GetTerms "themes" }}
   <span aria-hidden="true">·</span>
-  <span>{{ range $index, $theme := . }}{{ if $index }}, {{ end }}<a href="{{ $theme.RelPermalink }}">{{ $theme.LinkTitle }}</a>{{ end }}</span>
+  <span>
+    {{ range $index, $theme := . }}
+      {{ if $index }}, {{ end }}
+      {{ if $linkThemes }}<a href="{{ $theme.RelPermalink }}">{{ $theme.LinkTitle }}</a>{{ else }}{{ $theme.LinkTitle }}{{ end }}
+    {{ end }}
+  </span>
 {{ end }}
