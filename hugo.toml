@@ -7,6 +7,8 @@
 baseURL = 'https://fabricemetais.github.io/'
 title = 'Hugo Book'
 theme = 'hugo-book'
+defaultContentLanguage = 'fr'
+defaultContentLanguageInSubdir = false
 
 copyright = '[© CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode)'
 
@@ -46,21 +48,15 @@ enableGitInfo = true
 # See https://gohugo.io/content-management/multilingual/#translation-by-filename
 # And https://gohugo.io/content-management/multilingual/#translation-by-content-directory
 [languages]
+[languages.fr]
+  label = 'Français'
+  contentDir = 'content.fr'
+  locale = 'fr-FR'
+  weight = 1
 [languages.en]
   label = 'English'
   contentDir = 'content.en'
-  weight = 1
-
-[languages.zh]
-  label = 'Chinese'
-  contentDir = 'content.zh'
   weight = 2
-
-[languages.he]
-  label = 'Hebrew'
-  contentDir = 'content.he'
-  direction = 'rtl'
-  weight = 3
 
 [menu]
 [[menu.home]]
@@ -68,7 +64,7 @@ enableGitInfo = true
   pageRef = '/docs/getting-started/introduction'
   weight = 10
 [[menu.home]]
-  name = 'Showcases'
+  name = 'Exemples'
   pageRef = '/showcases/'
   weight = 20
 [[menu.home]]
@@ -78,7 +74,7 @@ enableGitInfo = true
 
 # [[menu.before]]
 [[menu.after]]
-  name = 'Single Page'
+  name = 'Page unique'
   url = '/docs/'
   weight = 10
 [[menu.after]]
