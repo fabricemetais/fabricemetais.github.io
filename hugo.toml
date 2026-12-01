@@ -77,14 +77,6 @@ enableGitInfo = true
   name = 'Page unique'
   url = '/docs/'
   weight = 10
-[[menu.after]]
-  name = 'Github'
-  url = 'https://github.com/alex-shpak/hugo-book/'
-  weight = 20
-[[menu.after]]
-  name = 'Codeberg'
-  url = 'https://codeberg.org/alex-shpak/hugo-book'
-  weight = 30
 
 [params]
   # (Optional, default light) Sets color theme: light, dark or auto.
