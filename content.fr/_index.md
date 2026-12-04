@@ -8,7 +8,7 @@ layout: landing
 
 L'amour tel qu'on le vit, par l'expérience d'un monde, au contact de l'autre, des autres.
 
-{{<button href="/docs/présentation/introduction/">}}Entrer{{</button>}}
+{{<button href="/docs/présentation/">}}Entrer{{</button>}}
 
 <br />
 <br />

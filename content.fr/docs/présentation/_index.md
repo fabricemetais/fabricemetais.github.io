@@ -1,4 +1,4 @@
 ---
-title: Présentation
+title: présentation
 weight: 10
 ---
