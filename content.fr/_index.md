@@ -4,13 +4,11 @@ layout: landing
 
 <br />
 
-# Hugo Book {anchor=false}
+# Amour vécu {anchor=false}
 
-Un thème de documentation pour [Hugo](https://gohugo.io), aussi simple qu’un livre.
+L'amour tel qu'on le vit, par l'expérience d'un monde, au contact de l'autre, des autres.
 
-Hugo Book propose une présentation claire pour rédiger, parcourir et maintenir une documentation technique.
-
-{{<button href="/docs/getting-started/introduction">}}Découvrir{{</button>}}
+{{<button href="/docs/getting-started/introduction">}}Entrer{{</button>}}
 
 <br />
 <br />
