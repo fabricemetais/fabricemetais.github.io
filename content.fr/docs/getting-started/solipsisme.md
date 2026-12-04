@@ -20,4 +20,4 @@ Voir le texte [Asymétrie radicale, pour un solipsisme altruiste](https://amu.ha
 à mettre dans un post :
 En 2010, j'avais rencontré, via facebook puis dans un café pour un entretien une personne qui était solipsiste pathologique. C'est à dire qu'il vivait un trouble psychologique, une sorte de détachement, d'anomalie du réel par lequel les 
 
-[^1]: {{< cite "Husserl19XX" >}}, p. XX.
+[^1]: Husserl19XX, p. XX.
