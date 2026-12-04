@@ -14,6 +14,7 @@ copyright = '[© CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcod
 
 # Book configuration
 disablePathToLower = true
+removePathAccents = true
 enableGitInfo = true
 
 [outputFormats]
@@ -61,7 +62,7 @@ enableGitInfo = true
 [menu]
 [[menu.home]]
   name = 'Documentation'
-  pageRef = '/docs/getting-started/introduction'
+  pageRef = '/docs/présentation/introduction'
   weight = 10
 [[menu.home]]
   name = 'Exemples'
