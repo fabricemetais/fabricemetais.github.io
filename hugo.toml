@@ -5,7 +5,7 @@
 # --gc -M -s exampleSite --themesDir ../.. -b http://127.0.0.1/
 
 baseURL = 'https://fabricemetais.github.io/'
-title = 'Hugo Book'
+title = 'Amour vécu'
 theme = 'hugo-book'
 defaultContentLanguage = 'fr'
 defaultContentLanguageInSubdir = false
@@ -90,11 +90,11 @@ enableGitInfo = true
 
   # (Optional, default false) Controlls breadcurms, if true breadcrumbs are displayed at the beginning of the document.
   # You can also specify this parameter per page in front matter.
-  BookBreadcrumbs = true
+  BookBreadcrumbs = false
 
   # (Optional, default false) Enableds incoming and outgoing links display next to table of contents on a page
   # You can also specify this parameter per page in front matter.
-  BookPageLinks = true
+  BookPageLinks = false
 
   # (Optional, default none) Set the path to a logo for the book.
   # If the logo is /static/logo.png then the path would be logo.png
