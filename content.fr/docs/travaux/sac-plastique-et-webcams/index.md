@@ -22,5 +22,3 @@ Pour le spectateur, l’expérience de ce vol improbable dépend :
 Cette pièce qui semble irréalisable n’a, jusqu’à maintenant, pas été réalisée. Cependant, une version plus terrestre et plus réalisable a été envisagée.
 
 ![Étude d’une version plus terrestre du projet](img/sac_et_webcam_2.gif)
-
-Source : [capture Wayback Machine](https://web.archive.org/web/20230323043744/https://fabricemetais.fr/aa/spip.php?page=article&id_article=7).

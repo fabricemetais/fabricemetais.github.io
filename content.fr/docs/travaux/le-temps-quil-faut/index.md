@@ -11,4 +11,6 @@ La capture Wayback ne contient pas de texte éditorial. Les visuels conservés d
 
 ![Note sur l’impossibilité de la possibilité, page 70](img/t_o_p70_note_the_impossibility_of_possibility.webp)
 
-Source : [capture Wayback Machine](https://web.archive.org/web/20230327125152/https://www.fabricemetais.fr/aa/spip.php?page=article&id_article=90).
+![Vignette du projet avec un chronomètre](img/le-temps_qu-il_faut_vignette.webp)
+
+![Chronomètre posé sur un bureau](img/screenshot_from_2019-04-15_17-38-46.webp)

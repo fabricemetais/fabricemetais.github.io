@@ -52,5 +52,3 @@ Fabrice Métais et Charles Lenay, “Vers une technologie du rapport à l'autre�
 ### Thèse
 
 Fabrice Métais, *Touching the Other Through the World: A Phenomenological, Ethical and Erotic Approach to Technology*, thèse de philosophie, Université de Technologie de Compiègne, 2013. [HAL](https://hal.archives-ouvertes.fr/tel-01766310)
-
-Source : [capture Wayback Machine](https://web.archive.org/web/20230327140636/https://www.fabricemetais.fr/aa/spip.php?page=article&id_article=69).

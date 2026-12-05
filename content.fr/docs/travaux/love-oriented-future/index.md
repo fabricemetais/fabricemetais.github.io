@@ -31,4 +31,8 @@ Then you guide me blindfolded as you improvise our way through the woods. When w
 
 ![Allée bordée de haies dans le paysage du projet](img/kiosque_et_pliure.webp)
 
-Source : [capture Wayback Machine](https://web.archive.org/web/20230323052345/https://fabricemetais.fr/aa/spip.php?page=article&id_article=43).
+![Schéma du trajet vers le lieu secret](img/lof_plot.webp)
+
+![Deux personnes les yeux bandés dans le paysage du projet](img/lof_vignette__.webp)
+
+![Deux personnes devant une carte du monde](img/screenshot_from_2018-09-24_15-10-24.webp)

@@ -20,5 +20,3 @@ Un guest star fantastique en la personne de Jean-Christophe Petit.
 Également pendant cette résidence, enregistrement d’un album sans titre — mais connu sous le nom de *Black Album* — en duo avec Olivier Zol pour le label Bourbaki.
 
 Les images, lecteurs audio et intégration Jamendo de la page d’origine ne sont pas inclus.
-
-Source : export SPIP du 13 juin 2013.

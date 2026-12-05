@@ -17,4 +17,20 @@ Along the creative process of this piece, students from the Université de Techn
 
 ![Schéma manuscrit avec les mentions AAD et LOF](img/gd-ouvrage_plan-2_.webp)
 
-Source : [capture Wayback Machine](https://web.archive.org/web/20230209145526/https://www.fabricemetais.fr/aa/spip.php?page=article&id_article=33).
+![Vue d’ensemble du parcours de l’installation](img/aad_vue_densemble.webp)
+
+![Interaction par téléphone entre deux participantes](img/aad_cam_phone.webp)
+
+![Carte-souvenir imprimée à la fin du parcours](img/aad_coupon.webp)
+
+![Installation lumineuse « Moi, l’autre »](img/aad_max.webp)
+
+![Un visiteur devant un dispositif photographique](img/aad_photom.webp)
+
+![Scène de l’installation autour du solipsisme](img/aad_solipsism.webp)
+
+![Vignette d’un film présentant le parcours de l’installation](img/aad_ar03_films_vignette.webp)
+
+![Visuel typographique « L’autre »](img/autre.webp)
+
+![Carte manuscrite des thèmes et des relations du projet](img/system_180301environ.webp)

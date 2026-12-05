@@ -17,4 +17,6 @@ Le jeu de l’intersubjectivité est une sorte de jeu de construction avec leque
 
 ![Sculpture textile à silhouette humaine, en fils rouges](img/lene_kilde.webp)
 
-Source : [capture Wayback Machine](https://web.archive.org/web/20230327131950/https://www.fabricemetais.fr/aa/spip.php?page=article&id_article=103).
+![Schéma de l’approche énactive et de la cognition sociale](img/screenshot_at_2018-03-27_14-38-23.webp)
+
+![Exercice de modélisation relationnelle autour de trois personnes](img/screenshot_from_2018-09-13_20-44-34.webp)

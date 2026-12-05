@@ -19,10 +19,10 @@ The MITT (“Module InterTact Tactos”) is a human-machine interface dedicated 
 
 ![Documentation technique du module MITT](img/K1_doc_technique_04.webp)
 
+![Matrice de capteurs et de stimulateurs tactiles du module MITT](img/k1_vig.webp)
+
 This device was developed in the CRED group (Cognitive Research and Enactive Design), part of the Costech laboratory (Connaissance, Organisation et Systèmes Techniques) at the Université de Technologie de Compiègne. Charles Lenay, Olivier Gapenne and Dominique Aubert were among those involved in its design.
 
 ![Module MITT utilisé pour les interactions tactiles](img/K1_mitt.webp)
 
 ![Logo de BQE Eyelevel Exhibition Space](img/eyelevel_newlogo.gif)
-
-Source : [capture Wayback Machine](https://web.archive.org/web/20230323052604/https://fabricemetais.fr/aa/spip.php?page=article&id_article=18).

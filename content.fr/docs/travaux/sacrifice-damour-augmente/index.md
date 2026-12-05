@@ -11,6 +11,8 @@ As if the speaker was the extremity of his voice, the extremity of his body. “
 
 ![Tas de pierres pour la première étape de la performance](img/060-le-tas.webp)
 
+![Image d’archive associée à la première étape de la performance](img/025-le-tas-2.webp)
+
 ### Day 2: *the fall* — Friche la Belle de Mai
 
 ![Animation de la performance à la Friche la Belle de Mai](img/sacrif_aa_friche.gif)
@@ -30,5 +32,3 @@ As if the speaker was the extremity of his voice, the extremity of his body. “
 ![Animation de la performance du feu](img/sacrif_aa_feu.gif)
 
 ![Autre vue du tas de pierres de la quatrième étape](img/101-le-tas-.webp)
-
-Source : [capture Wayback Machine](https://web.archive.org/web/20230604004710/https://www.fabricemetais.fr/aa/spip.php?page=article&id_article=5).

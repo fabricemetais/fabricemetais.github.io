@@ -32,4 +32,4 @@ Special thanks to Christophe Chave (La Distillerie) and Olivier Zol (Bourbaki).
 
 ![Le public de la performance](img/face_public.webp)
 
-Source : [capture Wayback Machine](https://web.archive.org/web/20220818052859/https://fabricemetais.fr/aa/spip.php?page=article&id_article=15).
+![Le chanteur et le mur de haut-parleurs pendant la performance](img/am_lov_vig.webp)

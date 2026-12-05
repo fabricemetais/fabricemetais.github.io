@@ -18,5 +18,3 @@ Puissante et fragile, quand elle se braque, quand elle oscille, et d’un oui, d
 Des Genies, il y a lignées, adaptées aux environnements, télescopiques, à bras dépliant ; ci-dessous, la petite :
 
 ![Fabrice Métais à côté d’une petite nacelle Genie](img/petite_genie.webp)
-
-Source : export SPIP du 13 juin 2013.

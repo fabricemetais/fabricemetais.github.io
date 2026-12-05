@@ -18,5 +18,3 @@ The archived page lists these tracks:
 - “human nature”
 - “PYT”
 - “lady in my life”
-
-Source : [capture Wayback Machine](https://web.archive.org/web/20230323034720/https://fabricemetais.fr/aa/spip.php?page=article&id_article=12).

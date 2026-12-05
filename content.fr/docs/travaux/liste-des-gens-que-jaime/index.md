@@ -14,5 +14,3 @@ Goody, Jack, Jean Bazin, et Alban Bensa. *La Raison graphique : la domestication
 Levinas, Emmanuel. *Le temps et l’autre*. Paris : Presses Universitaires de France, 2004 (recueil de conférences de 1946–1947).
 
 L’animation associée à la page d’origine n’est pas incluse.
-
-Source : [capture Wayback Machine](https://web.archive.org/web/20230323051047/https://fabricemetais.fr/aa/spip.php?page=article&id_article=45).

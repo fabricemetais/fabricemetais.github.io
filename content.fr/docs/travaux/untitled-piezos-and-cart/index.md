@@ -41,6 +41,6 @@ Le dispositif reprend le principe du landau : un chariot équipé de 32 micros p
 
 ![Dessin de C. Howland représentant le chariot](img/cart_tableau_.webp)
 
-![Logo de BQE Eyelevel Exhibition Space](img/eyelevel_newlogo.gif)
+![Pied et capteur au contact du sol](img/landeau_vig.webp)
 
-Source : [capture Wayback Machine](https://web.archive.org/web/20230604005053/https://www.fabricemetais.fr/aa/spip.php?page=article&id_article=19), publiée sous le titre *Untitled (Piezos and Cart)*, et export SPIP du 13 juin 2013 (« (landau et piezos) sans titre »).
+![Logo de BQE Eyelevel Exhibition Space](img/eyelevel_newlogo.gif)

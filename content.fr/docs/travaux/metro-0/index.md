@@ -12,5 +12,3 @@ Pour ce projet, on se sert de Max/MSP. L’objet « metro » est un métronome. 
 Le « metro 0 » est une absurdité du temps fini, comme 1/0 est une absurdité pour les mathématiques. Faute de donner l’infini tout le temps, la machine donne le maximum tant qu’elle le peut, jusqu’à ce qu’elle craque.
 
 Avec Max/MSP, je crée un « metro 0 » et le connecte à un « random 300 » — qui renvoie, pour chaque bang, un nombre aléatoire entre 0 et 299 —, lui-même connecté au synthé MIDI QuickTime via un « midiout 1 ».
-
-Source : [capture Wayback Machine](https://web.archive.org/web/20230327144827/https://www.fabricemetais.fr/aa/spip.php?page=article&id_article=6).

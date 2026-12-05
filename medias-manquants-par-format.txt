@@ -122,18 +122,20 @@ Intercontinental caress:
 
 PNG
 ---
+Les PNG ci-dessous ont ete recuperes, convertis en WebP sans perte et ranges
+dans les bundles correspondants :
 Amour Augmente, Etude:
-  Wayback cache: aae_vig-60ffd-f9d1c.png
+  Wayback cache: aae_vig-60ffd-f9d1c.png -> aae_vig.webp
 Sacrifice d'amour augmente:
-  Wayback cache: 025-le-tas-2-58eb1.png
+  Wayback cache: 025-le-tas-2-58eb1.png -> 025-le-tas-2.webp
 Amour Augmente, Dramaturgie (noms de vignettes Wayback):
-  aad_vue_densemble-848a0.png
-  aad_cam_phone-9da2e.png
-  aad_coupon-d90a4.png
-  aad_max-152fa.png
-  aad_photom-67624.png
-  aad_solipsism-d995b.png
-  aad_ar03_films_vignette-ec467-5296b.png
+  aad_vue_densemble-848a0.png -> aad_vue_densemble.webp
+  aad_cam_phone-9da2e.png -> aad_cam_phone.webp
+  aad_coupon-d90a4.png -> aad_coupon.webp
+  aad_max-152fa.png -> aad_max.webp
+  aad_photom-67624.png -> aad_photom.webp
+  aad_solipsism-d995b.png -> aad_solipsism.webp
+  aad_ar03_films_vignette-ec467-5296b.png -> aad_ar03_films_vignette.webp
 
 SWF
 ---
@@ -230,6 +232,45 @@ Le temps qu'il faut:
   t_o_experience=activity_vs_death=passivity.webp
   t_o_p70_note_the_impossibility_of_possibility.webp
 
+AUTRES IMAGES WEBP AJOUTEES DEPUIS WAYBACK
+-----------------------------------------
+Sacrifice d'amour augmente:
+  025-le-tas-2.webp
+Amour Augmente, Etude:
+  aae_vig.webp
+Amour Augmente, Dramaturgie:
+  aad_vue_densemble.webp
+  aad_cam_phone.webp
+  aad_coupon.webp
+  aad_max.webp
+  aad_photom.webp
+  aad_solipsism.webp
+  aad_ar03_films_vignette.webp
+  autre.webp
+  system_180301environ.webp
+American Lover:
+  am_lov_vig.webp
+Intercontinental caress:
+  k1_vig.webp
+Landau et piezos:
+  landeau_vig.webp
+Love Oriented Future:
+  lof_plot.webp
+  lof_vignette__.webp
+  screenshot_from_2018-09-24_15-10-24.webp
+One Missed Call:
+  screen_shot_2014-04-25_at_11.13.39_am.webp
+Le jeu de l'intersubjectivite:
+  screenshot_at_2018-03-27_14-38-23.webp
+  screenshot_from_2018-09-13_20-44-34.webp
+Le solipsiste:
+  gtcs_vig.webp
+Le temps qu'il faut:
+  le-temps_qu-il_faut_vignette.webp
+  screenshot_from_2019-04-15_17-38-46.webp
+Cosmos & Eros:
+  cosmos1_installation.webp
+
 FICHIERS DEJA RANGES DANS LES BUNDLES
 -------------------------------------
 Amour Augmente, Etude:
@@ -261,10 +302,12 @@ One Missed Call:
 LIMITE DE L'INVENTAIRE
 ----------------------
 L'export SPIP fournit 76 noms de fichiers distincts relies aux articles.
-Depuis le premier inventaire, 66 images WebP ont ete rangees dans 13 bundles.
-Elles remplacent plusieurs JPG/JPEG de l'export et incluent aussi des images
-supplementaires de Wayback. Le compte precedent de 66 fichiers a recuperer est
-donc obsolete; des medias audio, video, PDF, PNG et Flash restent manquants.
+Depuis le premier inventaire, 66 images WebP issues de JPG/JPEG ont ete rangees
+dans 13 bundles. 24 autres images WebP ont ete ajoutees depuis les PNG de
+Wayback, soit 90 images dans 14 bundles. Une image identique a une autre capture
+a ete dedoublonnee; le scan K1 en meilleure resolution remplace son ancienne
+version. Le compte precedent de 66 fichiers a recuperer est donc obsolete; des
+medias audio, video, PDF et Flash restent manquants.
 Les captures Wayback ajoutent des vignettes et des medias qui ne figurent pas
 dans l'export. Certains noms Wayback designent des versions redimensionnees
 ou recodees, et peuvent correspondre a un original deja liste sous un autre

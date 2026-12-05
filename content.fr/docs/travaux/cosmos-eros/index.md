@@ -7,4 +7,4 @@ weight: 40
 
 La racine de *cosmos* est aussi celle de *cosmétique*. Comme si l’univers était la pourpre du désir.
 
-Source : [capture Wayback Machine](https://web.archive.org/web/20230208133651/https://www.fabricemetais.fr/aa/spip.php?page=article&id_article=89).
+![Visuel « Cosmos / Éros » sur fond bleu et horizon marin](img/cosmos1_installation.webp)

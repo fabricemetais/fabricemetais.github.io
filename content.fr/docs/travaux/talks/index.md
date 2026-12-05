@@ -34,5 +34,3 @@ Nous considérerons la question de la forme : résulte-t-elle seulement de l’a
 ### 24 janvier 2013 — *Concrétudes contemporaines du toucher-l’autre* (in English)
 
 Phiteco seminar “From perceptual interaction to extended cognition”, Université de Technologie de Compiègne.
-
-Source : [capture Wayback Machine](https://web.archive.org/web/20230323050936/https://fabricemetais.fr/aa/spip.php?page=article&id_article=93).

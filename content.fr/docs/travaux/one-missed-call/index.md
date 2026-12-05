@@ -25,6 +25,8 @@ Levinas, Leroi-Gourhan, Derrida — an externalized body for the contact with th
 
 ![Vue de l’exposition One Missed Call à la galerie](img/1missed_call_vue1.webp)
 
+![Capture d’écran d’une vidéo de la résidence One Missed Call](img/screen_shot_2014-04-25_at_11.13.39_am.webp)
+
 For this symposium, I put together some prints regarding some of the research pathways explored during the residency, to share with my colleagues:
 
 - Acoustique du dilemme : le féminin et le tiers
@@ -88,5 +90,3 @@ I want to sincerely thank Locus Sonus, Seconde Nature, ESAAix, Fondation Vasarel
 ![Le Mazet, lieu du séjour de la résidence Locus Sonus en janvier et février](img/mazet.webp)
 
 ![Photographie de l’exposition et de ses documents](img/dsc_0273.webp)
-
-Source : [capture Wayback Machine](https://web.archive.org/web/20230606070113/https://fabricemetais.fr/aa/spip.php?page=article&id_article=64).
