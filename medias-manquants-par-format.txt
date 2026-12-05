@@ -1,0 +1,275 @@
+INVENTAIRE DES MEDIAS MANQUANTS
+Etat : inventaire provisoire, classe par extension.
+
+Les noms issus de l'export SPIP sont les noms de fichiers sources.
+Les noms precedes de "Wayback cache" sont des noms de vignettes dans l'archive
+et peuvent differer des originaux. Les references identiques ne sont listees
+qu'une fois lorsqu'un meme fichier sert a plusieurs articles.
+
+GIF
+---
+Amour Augmente, Etude:
+  Wayback cache: etude_technidbc1-b6fbc.gif
+Sacrifice d'amour augmente:
+  Wayback cache: sacrif_aa_fre0c8-354c5.gif
+  Wayback cache: sacrif_aa_ar3ca6-47d0a.gif
+  Wayback cache: sacrif_aa_feecab-d68fe.gif
+JPG / JPEG
+----------
+Les images de cette liste ont ete retrouvees au format WebP et rangees dans
+les bundles ci-dessous, sauf FM2.jpg (image externe, toujours manquante).
+Amour Augmente, Etude:
+  aa_affiche.jpg
+Sacrifice d'amour augmente (noms de vignettes Wayback):
+  060-le-tas-985ca.jpg
+  sacr_aa_chutte-002e6.jpg
+  004-le-tas-e16f3.jpg
+  096-le-tas--5bca0.jpg
+  101-le-tas--8ddcc.jpg
+Residence WTM au MAC de Marseille (image externe):
+  FM2.jpg
+American Lover:
+  la_provence.jpg
+  la_marseillaise.jpg
+  plan_large.jpg
+  gro_mur.jpg
+  en_mouv.jpg
+  singer.jpg
+  face_public.jpg
+Intercontinental caress:
+  K1_mitt.jpg
+  K1_cable.jpg
+  -1.jpg
+  K1_doc_technique_04.jpg
+Landau et piezos:
+  cart_poem.jpg
+  5705270411_bdeaf8df9b.jpg
+  5715630577_247622781d.jpg
+  5705260467_368fa455a2.jpg
+  cart_tableau_.jpg
+Amour Augmente, Dramaturgie:
+  AAD_fly_recto.jpg
+
+MOV
+---
+Amour Augmente, Etude:
+  AA_etude_pau.mov
+Sacrifice d'amour augmente:
+  enceinte.mov
+American Lover:
+  american_lover_0x2-2.mov
+Intercontinental caress:
+  test_capture.mov
+Piezos et landau:
+  landau_aurillac.mov
+  landau_aurillac_moyen.mov
+  landau_aurillac_moyen2.mov
+
+MP3
+---
+Untitled (thriller_01):
+  01_wanna_be_startin_something.mp3
+  02_baby_be_mine.mp3
+  03_the_girl_is_mine.mp3
+  04_thriller.mp3
+  05_beat_it.mp3
+  06_billie_jean.mp3
+  07_human_nature.mp3
+  08_PYT.mp3
+  09_lady_in_my_life.mp3
+Metro 0:
+  ts_exemple1.mp3
+  ts_exemple2.mp3
+  ts_exemple3.mp3
+(champs elysees, pudeur) sans titre:
+  ch_el_029.mp3
+WTM en residence au MAC de Marseille:
+  AA_bodyguard_002.mp3
+  AA_flute.mp3
+  AA_flute_003.mp3
+  AA_mac2_18000in.mp3
+  AA_mac2_3littlebirds.mp3
+  AA_mac2_40in.mp3
+  AA_mac2_aeiouy.mp3
+  AA_mac2_encore_2.mp3
+  AA_mac2_lecon1.mp3
+  AA_mac2_ma_douce.mp3
+  AA_mac2_ma_vie.mp3
+  AA_mac3_arkor_du_matin.mp3
+  AA_mac4_arkormatin.mp3
+  AA_mac4_jeunesse.mp3
+  AA_mac4_love_me_tender_002.mp3
+  AA_mac5_arkormatin_002.mp3
+  AA_mac5_arkormatin_004.mp3
+  AA_mac_lafontaine2.mp3
+  AA_mac_medley.mp3
+  AA_pigeon_vole.mp3
+  AA_pop_my_selector.mp3
+  AA_tintin.mp3
+  arrivee_au_mac_5_the_highway.mp3
+  arrivee_au_mac_5.mp3
+
+MP4
+---
+Sacrifice d'amour augmente:
+  saa_frac.mp4 (81.3 Mo, lien dans la capture Wayback)
+
+PDF
+---
+Intercontinental caress:
+  SCHOOL_NITE_FESTIVAL_OF_IDEAS_press_release_FINAL.pdf
+  K1_doc_technique_04-jpg_100_Gris_.pdf
+
+PNG
+---
+Amour Augmente, Etude:
+  Wayback cache: aae_vig-60ffd-f9d1c.png
+Sacrifice d'amour augmente:
+  Wayback cache: 025-le-tas-2-58eb1.png
+Amour Augmente, Dramaturgie (noms de vignettes Wayback):
+  aad_vue_densemble-848a0.png
+  aad_cam_phone-9da2e.png
+  aad_coupon-d90a4.png
+  aad_max-152fa.png
+  aad_photom-67624.png
+  aad_solipsism-d995b.png
+  aad_ar03_films_vignette-ec467-5296b.png
+
+SWF
+---
+Temporalite, alterite, eternite:
+  ana.swf (animation Flash; format obsolete)
+
+ZIP
+---
+Killing Prophets (application, pas un media):
+  kp_moins_un-2.zip
+Metro 0 (application, pas un media):
+  AA_ts.zip
+
+WEBP (IMAGES JPG/JPEG RECUPEREES ET RANGEES)
+--------------------------------------------
+Sacrifice d'amour augmente:
+  004-le-tas.webp
+  060-le-tas.webp
+  096-le-tas-.webp
+  101-le-tas-.webp
+  sacr_aa_chutte.webp
+Amour Augmente, Etude:
+  aa_affiche.webp
+  aaetude_comp.webp
+Amour Augmente, Dramaturgie:
+  AAD_fly_recto.webp
+  gd-ouvrage_plan-2_.webp
+American Lover:
+  en_mouv.webp
+  face_public.webp
+  gro_mur.webp
+  la_marseillaise.webp
+  la_provence.webp
+  plan_large.webp
+  singer.webp
+Intercontinental caress:
+  -1.webp
+  K1_cable.webp
+  K1_doc_technique_04.webp
+  K1_mitt.webp
+Landau et piezos:
+  5705260467_368fa455a2.webp
+  5705270411_bdeaf8df9b.webp
+  5715630577_247622781d.webp
+  cart_poem.webp
+  cart_tableau_.webp
+Love Oriented Future:
+  boites_judd.webp
+  env_boite_lettre.webp
+  image_sur_le_bureau.webp
+  kiosque_et_pliure.webp
+  lof1.webp
+  lof2.webp
+  lof3.webp
+  lof4.webp
+  lof5.webp
+  lof6.webp
+La couleur des yeux:
+  couleur_des_yeux.webp
+One Missed Call:
+  1missed_call_vue1.webp
+  1missed_call_vue2.webp
+  dsc_0273.webp
+  follow_s_c4.webp
+    (image fixe; la video complete manque)
+  imp_vue_de_la_gal_petit.webp
+  lamaindedieu.webp
+  ls_solips.webp
+  mazet.webp
+  parc-jourdan.webp
+  palette.webp
+  portrait_lev.webp
+  projects.webp
+  projects_profil.webp
+  slide1.webp
+  slide3.webp
+  slide6.webp
+  sound_map.webp
+Le jeu de l'intersubjectivite:
+  004_7919.webp
+  004_7920.webp
+  lene_kilde.webp
+  perfect_intersubjective_lovers.webp
+  theory_of_mind.webp
+Le solipsiste:
+  solipsiste.webp
+  solipsisme_dragonball.webp
+  solipsisme_peterpan.webp
+Les machines, les grues et les nacelles Genie:
+  grande_genie_001.webp
+  grande_genie_002.webp
+  petite_genie.webp
+Le temps qu'il faut:
+  t_o_experience=activity_vs_death=passivity.webp
+  t_o_p70_note_the_impossibility_of_possibility.webp
+
+FICHIERS DEJA RANGES DANS LES BUNDLES
+-------------------------------------
+Amour Augmente, Etude:
+  etude_technique.gif
+Sacrifice d'amour augmente:
+  sacrif_aa_arc.gif
+  sacrif_aa_feu.gif
+  sacrif_aa_friche.gif
+Sac plastique et webcams:
+  sac_et_webcam_.gif
+  sac_et_webcam_2.gif
+Landau et piezos:
+  landeau_pau.gif
+  landeau_pau_2c.gif
+  landau_schema.gif
+Intercontinental caress / Piezos et landau, fichier partage:
+  eyelevel_newlogo.gif (copie dans les deux bundles)
+Intercontinental caress:
+  kd.gif (renomme depuis kd_.gif)
+
+REFERENCES SANS FICHIER LOCAL IDENTIFIE
+---------------------------------------
+WTM au MAC de Marseille:
+  lecteur Jamendo pour l'album sans titre / "Black Album".
+One Missed Call:
+  les oeuvres audio et la video complete "Follow That (Screwed and Chopped)
+  Dream" restent a recuperer; une image fixe de la video est rangee.
+
+LIMITE DE L'INVENTAIRE
+----------------------
+L'export SPIP fournit 76 noms de fichiers distincts relies aux articles.
+Depuis le premier inventaire, 66 images WebP ont ete rangees dans 13 bundles.
+Elles remplacent plusieurs JPG/JPEG de l'export et incluent aussi des images
+supplementaires de Wayback. Le compte precedent de 66 fichiers a recuperer est
+donc obsolete; des medias audio, video, PDF, PNG et Flash restent manquants.
+Les captures Wayback ajoutent des vignettes et des medias qui ne figurent pas
+dans l'export. Certains noms Wayback designent des versions redimensionnees
+ou recodees, et peuvent correspondre a un original deja liste sous un autre
+nom.
+
+Plusieurs captures Wayback n'ont pas pu etre relues lors de l'inventaire.
+Cette liste est donc un inventaire des medias identifies, pas encore une
+garantie d'exhaustivite pour les 26 articles captures.

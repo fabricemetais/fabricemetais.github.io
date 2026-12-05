@@ -13,4 +13,8 @@ In an attempt to design the experience of the relation to the other (desire, dou
 
 Along the creative process of this piece, students from the Université de Technologie de Compiègne were invited to elaborate imaginative scenarios and model them with 3D graphics tools.
 
+![Affiche de l’installation Amour augmenté, dramaturgie](img/AAD_fly_recto.webp)
+
+![Schéma manuscrit avec les mentions AAD et LOF](img/gd-ouvrage_plan-2_.webp)
+
 Source : [capture Wayback Machine](https://web.archive.org/web/20230209145526/https://www.fabricemetais.fr/aa/spip.php?page=article&id_article=33).
