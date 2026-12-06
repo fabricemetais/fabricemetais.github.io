@@ -1,10 +1,11 @@
 INVENTAIRE DES MEDIAS MANQUANTS
-Etat : inventaire provisoire, classe par extension.
+Etat : inventaire provisoire des fichiers non retrouves, classe par extension.
 
 Les noms issus de l'export SPIP sont les noms de fichiers sources.
 Les noms precedes de "Wayback cache" sont des noms de vignettes dans l'archive
 et peuvent differer des originaux. Les references identiques ne sont listees
 qu'une fois lorsqu'un meme fichier sert a plusieurs articles.
+Les medias retrouves dans les bundles ont ete retires de cet inventaire.
 
 GIF
 ---
@@ -16,39 +17,8 @@ Sacrifice d'amour augmente:
   Wayback cache: sacrif_aa_feecab-d68fe.gif
 JPG / JPEG
 ----------
-Les images de cette liste ont ete retrouvees au format WebP et rangees dans
-les bundles ci-dessous, sauf FM2.jpg (image externe, toujours manquante).
-Amour Augmente, Etude:
-  aa_affiche.jpg
-Sacrifice d'amour augmente (noms de vignettes Wayback):
-  060-le-tas-985ca.jpg
-  sacr_aa_chutte-002e6.jpg
-  004-le-tas-e16f3.jpg
-  096-le-tas--5bca0.jpg
-  101-le-tas--8ddcc.jpg
 Residence WTM au MAC de Marseille (image externe):
   FM2.jpg
-American Lover:
-  la_provence.jpg
-  la_marseillaise.jpg
-  plan_large.jpg
-  gro_mur.jpg
-  en_mouv.jpg
-  singer.jpg
-  face_public.jpg
-Intercontinental caress:
-  K1_mitt.jpg
-  K1_cable.jpg
-  -1.jpg
-  K1_doc_technique_04.jpg
-Landau et piezos:
-  cart_poem.jpg
-  5705270411_bdeaf8df9b.jpg
-  5715630577_247622781d.jpg
-  5705260467_368fa455a2.jpg
-  cart_tableau_.jpg
-Amour Augmente, Dramaturgie:
-  AAD_fly_recto.jpg
 
 MOV
 ---
@@ -120,23 +90,6 @@ Intercontinental caress:
   SCHOOL_NITE_FESTIVAL_OF_IDEAS_press_release_FINAL.pdf
   K1_doc_technique_04-jpg_100_Gris_.pdf
 
-PNG
----
-Les PNG ci-dessous ont ete recuperes, convertis en WebP sans perte et ranges
-dans les bundles correspondants :
-Amour Augmente, Etude:
-  Wayback cache: aae_vig-60ffd-f9d1c.png -> aae_vig.webp
-Sacrifice d'amour augmente:
-  Wayback cache: 025-le-tas-2-58eb1.png -> 025-le-tas-2.webp
-Amour Augmente, Dramaturgie (noms de vignettes Wayback):
-  aad_vue_densemble-848a0.png -> aad_vue_densemble.webp
-  aad_cam_phone-9da2e.png -> aad_cam_phone.webp
-  aad_coupon-d90a4.png -> aad_coupon.webp
-  aad_max-152fa.png -> aad_max.webp
-  aad_photom-67624.png -> aad_photom.webp
-  aad_solipsism-d995b.png -> aad_solipsism.webp
-  aad_ar03_films_vignette-ec467-5296b.png -> aad_ar03_films_vignette.webp
-
 SWF
 ---
 Temporalite, alterite, eternite:
@@ -149,148 +102,6 @@ Killing Prophets (application, pas un media):
 Metro 0 (application, pas un media):
   AA_ts.zip
 
-WEBP (IMAGES JPG/JPEG RECUPEREES ET RANGEES)
---------------------------------------------
-Sacrifice d'amour augmente:
-  004-le-tas.webp
-  060-le-tas.webp
-  096-le-tas-.webp
-  101-le-tas-.webp
-  sacr_aa_chutte.webp
-Amour Augmente, Etude:
-  aa_affiche.webp
-  aaetude_comp.webp
-Amour Augmente, Dramaturgie:
-  AAD_fly_recto.webp
-  gd-ouvrage_plan-2_.webp
-American Lover:
-  en_mouv.webp
-  face_public.webp
-  gro_mur.webp
-  la_marseillaise.webp
-  la_provence.webp
-  plan_large.webp
-  singer.webp
-Intercontinental caress:
-  -1.webp
-  K1_cable.webp
-  K1_doc_technique_04.webp
-  K1_mitt.webp
-Landau et piezos:
-  5705260467_368fa455a2.webp
-  5705270411_bdeaf8df9b.webp
-  5715630577_247622781d.webp
-  cart_poem.webp
-  cart_tableau_.webp
-Love Oriented Future:
-  boites_judd.webp
-  env_boite_lettre.webp
-  image_sur_le_bureau.webp
-  kiosque_et_pliure.webp
-  lof1.webp
-  lof2.webp
-  lof3.webp
-  lof4.webp
-  lof5.webp
-  lof6.webp
-La couleur des yeux:
-  couleur_des_yeux.webp
-One Missed Call:
-  1missed_call_vue1.webp
-  1missed_call_vue2.webp
-  dsc_0273.webp
-  follow_s_c4.webp
-    (image fixe; la video complete manque)
-  imp_vue_de_la_gal_petit.webp
-  lamaindedieu.webp
-  ls_solips.webp
-  mazet.webp
-  parc-jourdan.webp
-  palette.webp
-  portrait_lev.webp
-  projects.webp
-  projects_profil.webp
-  slide1.webp
-  slide3.webp
-  slide6.webp
-  sound_map.webp
-Le jeu de l'intersubjectivite:
-  004_7919.webp
-  004_7920.webp
-  lene_kilde.webp
-  perfect_intersubjective_lovers.webp
-  theory_of_mind.webp
-Le solipsiste:
-  solipsiste.webp
-  solipsisme_dragonball.webp
-  solipsisme_peterpan.webp
-Les machines, les grues et les nacelles Genie:
-  grande_genie_001.webp
-  grande_genie_002.webp
-  petite_genie.webp
-Le temps qu'il faut:
-  t_o_experience=activity_vs_death=passivity.webp
-  t_o_p70_note_the_impossibility_of_possibility.webp
-
-AUTRES IMAGES WEBP AJOUTEES DEPUIS WAYBACK
------------------------------------------
-Sacrifice d'amour augmente:
-  025-le-tas-2.webp
-Amour Augmente, Etude:
-  aae_vig.webp
-Amour Augmente, Dramaturgie:
-  aad_vue_densemble.webp
-  aad_cam_phone.webp
-  aad_coupon.webp
-  aad_max.webp
-  aad_photom.webp
-  aad_solipsism.webp
-  aad_ar03_films_vignette.webp
-  autre.webp
-  system_180301environ.webp
-American Lover:
-  am_lov_vig.webp
-Intercontinental caress:
-  k1_vig.webp
-Landau et piezos:
-  landeau_vig.webp
-Love Oriented Future:
-  lof_plot.webp
-  lof_vignette__.webp
-  screenshot_from_2018-09-24_15-10-24.webp
-One Missed Call:
-  screen_shot_2014-04-25_at_11.13.39_am.webp
-Le jeu de l'intersubjectivite:
-  screenshot_at_2018-03-27_14-38-23.webp
-  screenshot_from_2018-09-13_20-44-34.webp
-Le solipsiste:
-  gtcs_vig.webp
-Le temps qu'il faut:
-  le-temps_qu-il_faut_vignette.webp
-  screenshot_from_2019-04-15_17-38-46.webp
-Cosmos & Eros:
-  cosmos1_installation.webp
-
-FICHIERS DEJA RANGES DANS LES BUNDLES
--------------------------------------
-Amour Augmente, Etude:
-  etude_technique.gif
-Sacrifice d'amour augmente:
-  sacrif_aa_arc.gif
-  sacrif_aa_feu.gif
-  sacrif_aa_friche.gif
-Sac plastique et webcams:
-  sac_et_webcam_.gif
-  sac_et_webcam_2.gif
-Landau et piezos:
-  landeau_pau.gif
-  landeau_pau_2c.gif
-  landau_schema.gif
-Intercontinental caress / Piezos et landau, fichier partage:
-  eyelevel_newlogo.gif (copie dans les deux bundles)
-Intercontinental caress:
-  kd.gif (renomme depuis kd_.gif)
-
 REFERENCES SANS FICHIER LOCAL IDENTIFIE
 ---------------------------------------
 WTM au MAC de Marseille:
@@ -301,18 +112,14 @@ One Missed Call:
 
 LIMITE DE L'INVENTAIRE
 ----------------------
-L'export SPIP fournit 76 noms de fichiers distincts relies aux articles.
-Depuis le premier inventaire, 66 images WebP issues de JPG/JPEG ont ete rangees
-dans 13 bundles. 24 autres images WebP ont ete ajoutees depuis les PNG de
-Wayback, soit 90 images dans 14 bundles. Une image identique a une autre capture
-a ete dedoublonnee; le scan K1 en meilleure resolution remplace son ancienne
-version. Le compte precedent de 66 fichiers a recuperer est donc obsolete; des
-medias audio, video, PDF et Flash restent manquants.
-Les captures Wayback ajoutent des vignettes et des medias qui ne figurent pas
-dans l'export. Certains noms Wayback designent des versions redimensionnees
-ou recodees, et peuvent correspondre a un original deja liste sous un autre
-nom.
+Les images JPG/JPEG et PNG converties en WebP, ainsi que les fichiers deja
+ranges dans les bundles, ont ete retires de cette liste apres verification de
+leur presence dans le depot.
+
+Les quatre noms de GIF provenant du cache Wayback ne sont pas presents sous ces
+noms exacts. Ils peuvent correspondre a des GIF deja ranges dans les bundles,
+mais cette equivalence n'a pas ete confirmee.
 
 Plusieurs captures Wayback n'ont pas pu etre relues lors de l'inventaire.
-Cette liste est donc un inventaire des medias identifies, pas encore une
-garantie d'exhaustivite pour les 26 articles captures.
+Cette liste reste provisoire et ne garantit pas l'exhaustivite pour les
+26 articles captures.

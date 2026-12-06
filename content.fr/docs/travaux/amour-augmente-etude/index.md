@@ -3,6 +3,8 @@ title: "Amour Augmenté, Etude"
 weight: 120
 ---
 
+# Amour Augmenté, Étude
+
 Installation @ Videopolis Festival 2011 (Metro Gallery, Baltimore, MD, USA) and performance @ La compagnie on February 8 and 16, 2008. About the sense of touch and the sense of time, about remaking gestures, about what you can’t just have back.
 
 *mai 2011*
