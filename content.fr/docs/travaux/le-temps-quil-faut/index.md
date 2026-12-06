@@ -7,7 +7,7 @@ weight: 30
 
 Composante vidéo de l’œuvre, autour du temps nécessaire pour répéter dix fois le prénom « Amandine ».
 
-{{< archive-org id="le-temps_qu-il_faut_800" title="Le temps qu'il faut" >}}
+{{< archive-org id="le-temps_qu-il_faut_800" src="https://archive.org/download/le-temps_qu-il_faut_800/le-temps_qu-il_faut_800.mp4" poster="https://archive.org/download/le-temps_qu-il_faut_800/le-temps_qu-il_faut_800.thumbs/le-temps_qu-il_faut_800_000020.jpg" title="Le temps qu'il faut" >}}
 
 La capture Wayback ne contient pas de texte éditorial. Les visuels conservés dans le bundle complètent la page.
 

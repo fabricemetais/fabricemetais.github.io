@@ -1,0 +1,7 @@
+{{- $preload := .preload | default "metadata" -}}
+<div class="video-embed">
+  <video controls playsinline preload="{{ $preload }}" aria-label="{{ .title }}"{{ with .poster }} poster="{{ . }}"{{ end }}>
+    <source src="{{ .src }}" type="video/mp4">
+    Votre navigateur ne prend pas en charge la lecture des vidéos. <a href="{{ .src }}">Télécharger la vidéo</a>.
+  </video>
+</div>

@@ -2,8 +2,10 @@
 {{- if not $id -}}
   {{- errorf "The archive-org shortcode requires an id parameter: %s" .Position -}}
 {{- end -}}
+{{- $src := .Get "src" -}}
+{{- if not $src -}}
+  {{- errorf "The archive-org shortcode requires a src parameter: %s" .Position -}}
+{{- end -}}
 {{- $title := .Get "title" | default "Vidéo hébergée sur Internet Archive" -}}
-<div class="video-embed">
-  <iframe src="https://archive.org/embed/{{ $id }}" title="{{ $title }}" loading="lazy" allowfullscreen></iframe>
-</div>
+{{- partial "video-player.html" (dict "src" $src "title" $title "poster" (.Get "poster") "preload" (.Get "preload")) -}}
 <p><a href="https://archive.org/details/{{ $id }}">Voir la notice sur Internet Archive</a></p>
