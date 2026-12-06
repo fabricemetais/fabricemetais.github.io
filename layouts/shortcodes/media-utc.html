@@ -3,7 +3,7 @@
   {{- errorf "The media-utc shortcode requires a url parameter: %s" .Position -}}
 {{- end -}}
 {{- $title := .Get "title" | default "Vidéo hébergée sur Media UTC" -}}
-<div class="media-utc-embed">
+<div class="video-embed">
   <iframe src="{{ $url }}?is_iframe=true" title="{{ $title }}" loading="lazy" allowfullscreen></iframe>
 </div>
 <p><a href="{{ $url }}">Voir la vidéo sur Media UTC</a></p>

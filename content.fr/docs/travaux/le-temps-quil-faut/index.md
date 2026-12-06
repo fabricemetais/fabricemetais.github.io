@@ -5,6 +5,10 @@ weight: 30
 
 *octobre 2018*
 
+Composante vidéo de l’œuvre, autour du temps nécessaire pour répéter dix fois le prénom « Amandine ».
+
+{{< archive-org id="le-temps_qu-il_faut_800" title="Le temps qu'il faut" >}}
+
 La capture Wayback ne contient pas de texte éditorial. Les visuels conservés dans le bundle complètent la page.
 
 ![Extrait de texte soulignant l’activité, la passivité et la mort](img/t_o_experience=activity_vs_death=passivity.webp)
