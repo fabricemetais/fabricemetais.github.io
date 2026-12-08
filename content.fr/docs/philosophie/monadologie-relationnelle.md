@@ -3,33 +3,33 @@ title: "Monadologie relationnelle"
 weight: 10
 ---
 
-# Saara, la monade reine — Saara et la multitude
+# XXXXX, la monade reine — XXXXX et la multitude
 
-(Un geste d’amour dans le monde, un poème d’amour qui parle du monde et un essai philosophique et phénoménologique sur l’amour, adressé à celle que j’aime : Saara.)
+(Un geste d’amour dans le monde, un poème d’amour qui parle du monde et un essai philosophique et phénoménologique sur l’amour, adressé à celle que j’aime : XXXXX)
 
 ## Préambules
 
-### Préambule — Saara, mon amour, je t'écris cette lettre — pardonne mon indécence, je crois savoir que ça ne te plaira pas que j'expose ainsi la manière que tu as d'inonder mes pensées
+### Préambule — XXXXX, mon amour, je t'écris cette lettre — pardonne mon indécence, je crois savoir que ça ne te plaira pas que j'expose ainsi la manière que tu as d'inonder mes pensées
 
-On le comprendra si on lit plus avant le texte : je suis convaincu que pour écrire quelque chose de sensé sur l'amour, quelque chose comme une science de l'amour, il faudra aimer. Il faudra chanter l'amour, le dire, et aimer, le tout en une seule et même parole adressée à la singularité d'un visage qui aura appelé et ainsi engendré l'amour et l'amant : Saara, je t'aime.
+On le comprendra si on lit plus avant le texte : je suis convaincu que pour écrire quelque chose de sensé sur l'amour, quelque chose comme une science de l'amour, il faudra aimer. Il faudra chanter l'amour, le dire, et aimer, le tout en une seule et même parole adressée à la singularité d'un visage qui aura appelé et ainsi engendré l'amour et l'amant : XXXXX, je t'aime.
 
-Il ne s'agit pas d'une dédicace : le poème que je t'adresse n'a pas d'autre raison d'être que tes yeux, tes lèvres, tes petits cheveux blonds avec cette mêche dont tu ne sais que faire, ce vulgaire élastique qui les retient à l'arrière de ton petit crâne, ce petit mouvement que tu fait en rejetant ta tête en arrière et qui signifie que nous rions et que tu me dédaigne un peu, pour rire ; les heures que nous passons dans ma voiture à ne rien nous dire.
+Il ne s'agit pas d'une dédicace : le poème que je t'adresse n'a pas d'autre raison d'être que tes yeux, tes lèvres, tes petits cheveux blonds avec cette mêche dont tu ne sais que faire, ce vulgaire élastique qui les retient à l'arrière de ton petit crâne, ce petit mouvement que tu fais en rejetant ta tête en arrière et qui signifie que nous rions et que tu me dédaignes un peu, pour rire ; les heures que nous passons dans ma voiture à ne rien nous dire.
 
 De ce qu'avec toi la réalité mondaine est très nettement reléguée aux arrières plans (oups, qu'en dirait Levinas, de cet amour qui flirt avec l'immatériel, qui flirt avec la légèreté du rêve). Dans un érotisme pur, non encore grêvé par la pesanteur de l'éthique maternelle, de ceux qu'il faut nourrir et loger. De l'insolence et de l'insoumission du désir. De ce que mon esclavage à tes pieds est la promotion radicale de ma liberté, dans le danger des absolus, loin de toute idée de mesure et de toute mesure de l'idée.
 
-Parce qu'avec toi, dès le début ou presque, je ne me suis pas embarrassé d'attendre un retour, que je pouvais t'aimer en pur perte comme il se doit pour les âmes romantiques – comme il se doit pour les âmes.
+Parce qu'avec toi, dès le début ou presque, je ne me suis pas embarrassé d'attendre un retour, que je pouvais t'aimer en pur perte comme il se doit pour les âmes.
 
-Bien sûr je suis partagé déjà, parce que je doute que la phénoménologie te passionne, je doute que tu lises les ouvrages d'Husserl et Levinas
+Contingence, fidélité, oubli : je suis dans l'urgence d'écrire ce texte, avant que je ne t'oublie, avant que déjà je ne t'aime plus, avant que tu retombes. Je m'auto-convaincs que tu m'appelles, tu m'appelles à m'auto-convaincre : tout est signe en moi d'une liberté en lutte, submergée par ce contre quoi elle lutte : toi.
 
-contingence, fidélité, oubli : je suis dans l'urgence d'écrire ce texte, avant que je ne t'oublie, avant que déjà je ne t'aime plus, avant que tu retombes. Je m'auto-convaincs que tu m'appelles, tu m'appelles à m'auto-convaincre : tout est signe en moi d'une liberté en lutte, submergée par ce contre quoi elle lutte : toi.
+### Préambule pour tout lecteur qui ne serait pas XXXXX
 
-### Préambule pour tout lecteur qui ne serait pas Saara — (philosophes, scientifiques, amis, famille, autres femmes, inconnus, personnes du futur, etc.) — Le texte que vous êtes en train de lire est une lettre d'amour, un poème, que j'adresse avec tout mon cœur à celle que j'aime, elle se prénomme Saara (si elle est d'accord, je mettrais une photo pour que vous voyez à quel point elle est jolie ; mais bien sûr elle n'est pas que jolie, bien sûr)
+Philosophes, scientifiques, amis, famille, autres femmes, inconnus, personnes du futur, etc., le texte que vous êtes en train de lire est une lettre d'amour, un poème, que j'adresse avec tout mon cœur à celle que j'aime, elle se prénomme XXXXX (si elle est d'accord, je mettrais une photo pour que vous voyez à quel point elle est jolie ; mais bien sûr elle n'est pas que jolie, bien sûr).
 
-C'est une lettre qui n'a qu'une seule destinataire, mais c'est aussi un texte scientifique. L'un devrait ne pas empêcher l'autre, à condition de bien circonscrire le régime d'une adresse double : celle qui signifie dans l'enjeu du désir (Saara), celle qui s'inscrit dans la visée universaliste de la science (les autres).
+C'est une lettre qui n'a qu'une seule destinataire, mais c'est aussi un texte scientifique. L'un devrait ne pas empêcher l'autre, à condition de bien circonscrire le régime d'une adresse double : celle qui signifie dans l'enjeu du désir (XXXXX), celle qui s'inscrit dans la visée universaliste de la science (les autres).
 
 Questions :
 
-Fait-on encore place aux collègues chercheurs comme à des singularités ? Ou ne sont-ils que des machines à écrire et à répéter (Derrida) ? Sont-ils morts ? (non, ils ne sont pas morts, mais l'amour est politiquement incorrect et injuste, aimer Saara c'est laisser pour mort tous les autres (?))
+Fait-on encore place aux collègues chercheurs comme à des singularités ? Ou ne sont-ils que des machines à écrire et à répéter (Derrida) ? Sont-ils morts ? (non, ils ne sont pas morts, mais l'amour est politiquement incorrect et injuste, aimer XXXXX c'est laisser pour mort tous les autres (?))
 
 ## Méthodologie
 
@@ -52,7 +52,7 @@ Une science adressée, c'est à dire un cyborg (non pas au sens d'un organisme c
 Nous commençons ce texte comme un standard texte scientifique adressée de manière anonyme à l'universalité de la *communauté scientifique*. Mais bientôt, pour rester en cohérence avec son propos, notre texte ne pourra plus s'adresser au il anonyme, et devra chercher la concrétude d'un contact avec une personne réelle, saisissable.
 
 La question d'une adresse double provient d'une réflexion à caractère épistémologique sur la possibilité d'une science (sensée) de l'amour (ne reproduisant pas les erreurs du héros de Charles Cros). Cette réflexion épistémologique voudra chercher cohérence entre ce que la science entend décrire, et la manière dont une science peut encore faire sens. Elle est inspirée de la phénoménologie levinassienne ; en particulier, elle mobilise la distinction entre le Dire et le Dit telle qu'énoncée dans Autrement qu'être.
-Entre le Dire et le Dit, entre une parole habitée de désir et encore toute tendue vers l'autre pour la toucher - Saara, toi qui me fuis, et tant mieux peut être - et une parole vidée de toute subjectivité, pure répétition de machine à écrire et de photocopieuse, itération de la structure transcendantale de l'ego,, c'est un numéro d'équilibriste que la langue devrait assumer pour parler d'amour, pour se lancer dans une science sensée de l'amour, une science, solipsiste ou relationnelle. L'adresse du Dire, parler à celle que j'aime. Aimer en parlant d'amour. Pour faire sens le discours doit être pris dans l'enjeu d'une monade relationnelle .
+Entre le Dire et le Dit, entre une parole habitée de désir et encore toute tendue vers l'autre pour la toucher - XXXXX, toi qui me fuis, et tant mieux peut être - et une parole vidée de toute subjectivité, pure répétition de machine à écrire et de photocopieuse, itération de la structure transcendantale de l'ego,, c'est un numéro d'équilibriste que la langue devrait assumer pour parler d'amour, pour se lancer dans une science sensée de l'amour, une science, solipsiste ou relationnelle. L'adresse du Dire, parler à celle que j'aime. Aimer en parlant d'amour. Pour faire sens le discours doit être pris dans l'enjeu d'une monade relationnelle .
 
 L'adresse du Dit, celui de la répétition, celui des spectres de la communauté scientifique.
 
@@ -108,17 +108,17 @@ Rendre compte du rapport à autrui sans voir d'abord en l'autre un semblable, c'
 
 p20 "Dès lors le moi ainsi réduit réalisera un mode de philosopher solipsiste." [MC]
 
-SAARA is the chinese room. I have no idea if she understands chinese or not, she just gives me (more or less) coherent answers. But I don't care, I still love her. Have you ever been in love with a chinese room ?
+XXXXX is the chinese room. I have no idea if she understands chinese or not, she just gives me (more or less) coherent answers. But I don't care, I still love her. Have you ever been in love with a chinese room ?
 
 ## La monade relationnelle
 
 ### Contingence et nécessité
 
-1) J'ai rencontré Saara
+1) J'ai rencontré XXXXX
 
 C'est un fait. Il semble que la question contingence vs nécessité perde de sa splendeur une fois considérée depuis la subjectivité solipsiste seule. La contingence résonne dans le domaine de la mienneté (J.M. Salanskis, TS 60-61). La liberté du sujet : il y a plusieurs possibilités, plusieurs urgences même, plusieurs monades. Est ce que la liberté, quand elle pointe le bout de son nez, est, précisément, le moment où le sujet sort du monadisme exclusif, pour mettre le quart d'un orteil dans l'inter-monadisme ? Quand le sujet est éperdument amoureux, il n'y a pas de choix, mais le choix aurait précédé ? (JL Marion, PE) L'amant serait-il né d'un choix ?
 
-2) Pour le phénoménologue, solipsiste, qui a *décidé* d'être amoureux (d'être amant), parce que Saara l'a inspiré, il n'y a pas de place pour une pluralité de possibles :
+2) Pour le phénoménologue, solipsiste, qui a *décidé* d'être amoureux (d'être amant), parce que XXXXX l'a inspiré, il n'y a pas de place pour une pluralité de possibles :
 
 Contingence et liberté, j'ai le choix entre plusieurs possibilités. La mienneté de l'action au sein de la contingence est la liberté (JMS, TS p61)
 
@@ -164,17 +164,17 @@ De part la finitude inhérente au temps de travail et à l'intelligence disponib
 
 **- Elle est un point de vue sur le monde. Elle contient en puissance toutes les possibilités du monde.**
 
-La monade n'est pas un être, elle est une dimension de l'intrigue (cf. le difficile problème de parler de l'autre avec le langage de l'être). L'intrigue reine est SAARA (?). Elle règne sur toutes les autres monades.
+La monade n'est pas un être, elle est une dimension de l'intrigue (cf. le difficile problème de parler de l'autre avec le langage de l'être). L'intrigue reine est XXXXX (?). Elle règne sur toutes les autres monades.
 
-L'apport principal du concept de monade relationnelle tient à ce qu'elle insiste sur le côté relationnelle du sens. La monade SAARA ne concerne pas SAARA en tant qu'individu, mais la relation que j'entretiens avec SAARA. Cette relation est absolument indivisible - c'est à dire qu'elle n'est pas formée de deux pôles (moi et elle), mais uniquement dans la signifiance du contact entre elle et moi, contact dont le mouvement même précède toute réciprocité, s'inscrivant avant tout dans une asymétrie radicale. L'asymétrie est indivisible. Le monde(Saara) est l'asymétrie me séparant de Saara – désir, obsession – s'incarnant dans les distances et les possibilités, en tant que distances et possibilités.
+L'apport principal du concept de monade relationnelle tient à ce qu'elle insiste sur le côté relationnelle du sens. La monade XXXXX ne concerne pas XXXXX en tant qu'individu, mais la relation que j'entretiens avec XXXXX. Cette relation est absolument indivisible - c'est à dire qu'elle n'est pas formée de deux pôles (moi et elle), mais uniquement dans la signifiance du contact entre elle et moi, contact dont le mouvement même précède toute réciprocité, s'inscrivant avant tout dans une asymétrie radicale. L'asymétrie est indivisible. Le monde(XXXXX) est l'asymétrie me séparant de XXXXX – désir, obsession – s'incarnant dans les distances et les possibilités, en tant que distances et possibilités.
 
-Le monde(Saara) n'est pas le monde vu par Saara, ni le monde envisagé depuis le point de vue de Saara, ni le monde que le sujet, par introjection, voit à travers les yeux de Saara. Le monde(Saara) est la manière mondaine de la relation à l'autre quand elle s'incarne dans la responsabilité et l'érotique appelées par Saara. Le monde(Saara) est le monde – possibilités d'actions, futur, avenir, bien – en tant qu'appelé par Saara, en tant que pénétré par la signifiance de son appel. Le monde(Saara) est une définition, plurielle et mouvante, du bien. Le monde(Saara) est une temporéisation propre.
+Le monde(XXXXX) n'est pas le monde vu par XXXXX, ni le monde envisagé depuis le point de vue de XXXXX, ni le monde que le sujet, par introjection, voit à travers les yeux de XXXXX. Le monde(XXXXX) est la manière mondaine de la relation à l'autre quand elle s'incarne dans la responsabilité et l'érotique appelées par XXXXX. Le monde(XXXXX) est le monde – possibilités d'actions, futur, avenir, bien – en tant qu'appelé par XXXXX, en tant que pénétré par la signifiance de son appel. Le monde(XXXXX) est une définition, plurielle et mouvante, du bien. Le monde(XXXXX) est une temporéisation propre.
 
-Le monde (Saara), ou le monde(premier venu), ce n'est pas le monde en tant qu'ensemble d'étants, en tant que la totalité des étants du « monde ». C'est la possibilité de faire monde – c'est à dire ma vie. Si – imaginons – d'un coup d'un seul, une brèche sismique s'ouvre en travers du bureau et que mon collègue est sur le point d'être aspiré, j'aurais à sauter pour l'aider à remonter, au péril de ma vie. Je ne dis pas que je le ferais, je ne dis pas que je suis un héros ; je dis simplement que l'enjeu de l'apparition de mon collègue au bord du précipice est celui d'un appel à l'aide, celui d'un appel à mon sacrifice. Ultimement tout visage est l'appel à une responsabilité infini, et cette responsabilité inclut toutes les possibilités du monde.
+Le monde (XXXXX), ou le monde(premier venu), ce n'est pas le monde en tant qu'ensemble d'étants, en tant que la totalité des étants du « monde ». C'est la possibilité de faire monde – c'est à dire ma vie. Si – imaginons – d'un coup d'un seul, une brèche sismique s'ouvre en travers du bureau et que mon collègue est sur le point d'être aspiré, j'aurais à sauter pour l'aider à remonter, au péril de ma vie. Je ne dis pas que je le ferais, je ne dis pas que je suis un héros ; je dis simplement que l'enjeu de l'apparition de mon collègue au bord du précipice est celui d'un appel à l'aide, celui d'un appel à mon sacrifice. Ultimement tout visage est l'appel à une responsabilité infini, et cette responsabilité inclut toutes les possibilités du monde.
 
 Grâce au motif de la MR, on ne fait pas de la subjectivité une monade, on dépasse le modèle de la subjectivité individuelle au profit d'une subjectivité relationnelle (une subjectivité levinassienne - conforme aux descriptions du phénoménologue).
 
-La monade est *pour-l'autre*. La monade relationnelle contient le monde entier, non pas seulement que le monde soit tant différent pour elle1 ou pour elle2, mais parce que le monde est dû à l'autre, et il bascule radicalement d'être dû à elle1 à être dû à elle2 (par exemple Saara et Nama). Les deux mondes – qui sont le même – ont des sens radicalement différents en tant que l'un est du à Saara et l'autre à Nama, et ce n'est pas le même monde, elles ne veulent pas le même monde, elles n'appellent pas le même soin, la même esthétique concrète.
+La monade est *pour-l'autre*. La monade relationnelle contient le monde entier, non pas seulement que le monde soit tant différent pour elle1 ou pour elle2, mais parce que le monde est dû à l'autre, et il bascule radicalement d'être dû à elle1 à être dû à elle2 (par exemple XXXXX et Nama). Les deux mondes – qui sont le même – ont des sens radicalement différents en tant que l'un est du à XXXXX et l'autre à Nama, et ce n'est pas le même monde, elles ne veulent pas le même monde, elles n'appellent pas le même soin, la même esthétique concrète.
 
 #### Monade surgissante, Monade récurante
 
@@ -202,7 +202,7 @@ Efforçons nous, d'abord de ne pas entendre seulement, en ce mot, quelque chose 
 
 La monade est orientée temporellement, elle est une cellule dynamique. Elle est comme un savon oblong serré enter deux mains mouillées. Elle s'échappe de ce qui la serre.[ce qui la serre, c'est le présent, le présent écrase entre ces deux mains la monade qui déjà le fuit, le présent lui-même est fait de cette fuite – le présent c'est l'avènement du deux, alors que l'autre, c'est à dire l'asymétrie de la relation, c'est à dire le coeur signifiant de la monade, c'est l'avenir pur ou le retard infini (il faut ôter ici, des mots avenir et retard, tout rapport à une chronologie. L'avenir pur et le retard sont des mots différents qui visent l'autre du temps chronologique, ce qui dans l'expérience quasi-phénoménologique du temps, il y a bien autre chose que la chronologie. Il en va, pour l'expérience du temps, de la pénétration de l'autre dans le réseau onto-chronologique du monde matériel (avec sa dimension contingente : on peut imaginer que le temps pourrait avoir une incarnation onto-chronologique différente, comme c'est le cas par exemple, avec un peu d'empathie, pour l'insecte(?)), technique, fait de rythmes et de cadence, d'aller-retours spatiaux temporels] Elle s'échappe à elle même. Elle s'échappe à travers le temps des horloges, ce que l'on dit du temps, les jours qui s'enchaînent au nuit dans le quotidien, elle s'échappe, elle est fuyante avant toute chose, elle est fuyante au devant de la chose, elle s'oriente vers la chose en tant que chose encore à saisir, elle est en tension, et cette tension est temporale. Comme si le retard infini de Autrement qu'être, le laps, la culpabilité, la bonté – l'autre en tant anachronique, renvoyant déjà d'urgence à la responsabilité – avait pour pendant, dans la description d'une tension impatiente vers le futur, nourrie en son sein par l'avenir pur. De la temporalité de la monade on dira qu'elle est une propulsion : deux consciences se rencontrent dans le présent alors que la différence infranchissable se révèle dans l'ombre du hors-présent.
 
-Saara et le temps. Ce n'est pas le temps des projets. Clairement celui de l'impatience, même pas vraiment l'impatience du saisir de la chair. Mais l'immanence d'un message dans mon téléphone, l'imminence de se retrouver pour faire quelques missions mondaines. L'urgence dans le « penser à elle « de déjà me perdre en ressentiments et en complication » du caractère *essentiellement* (je souligne) de l'inter-monadisme.
+XXXXX et le temps. Ce n'est pas le temps des projets. Clairement celui de l'impatience, même pas vraiment l'impatience du saisir de la chair. Mais l'immanence d'un message dans mon téléphone, l'imminence de se retrouver pour faire quelques missions mondaines. L'urgence dans le « penser à elle « de déjà me perdre en ressentiments et en complication » du caractère *essentiellement* (je souligne) de l'inter-monadisme.
 
 Avenir pur = le je est en contact avec quelque chose de radicalement autre ; futur = anticipation, dans le temps synchronisé
 
@@ -234,7 +234,7 @@ Nous traiterons cette question indépendamment, et en quelque sorte comme surplo
 
 C'est très important de décrire comment les monades se touchent. C'est très important de décrire comment l'ego survit hors des monades : où est-il ? Demandera-t-on. Y a-t-il autre chose que des monades ? Non, il s'agit seulement de décrire une tendance intrinsèque à la réalisation monadique – c'est à dire aussi, inter-monadique : l'ego voudrait sortir jaillir – dans une de ses dimension au moins. Peut-être s'extraire du monadisme
 
-On fait de l'ego ce jaillissement hors monadisme, alors même que l'ego se retrouve responsabilité seulement au coeur de la monade. **Le lieu de naissance de l'ego c'est la monade**, lieu de naissance infini, autre du temps, responsabilité, sainteté, désir. Le lieu de naissance de l'ego c'est la monade, elle porte le nom de Saara, quand je t'écris en ce moment ces mots – qu'en ces mots même je suis – et du bout des doigts, nous nous touchons à peine. Et après il s'extrait quand il s'oublie dans le multiple et l'intrigue marquée du sceau du tiers et de la justice et du calcul, la complexité.
+On fait de l'ego ce jaillissement hors monadisme, alors même que l'ego se retrouve responsabilité seulement au coeur de la monade. **Le lieu de naissance de l'ego c'est la monade**, lieu de naissance infini, autre du temps, responsabilité, sainteté, désir. Le lieu de naissance de l'ego c'est la monade, elle porte le nom de XXXXX, quand je t'écris en ce moment ces mots – qu'en ces mots même je suis – et du bout des doigts, nous nous touchons à peine. Et après il s'extrait quand il s'oublie dans le multiple et l'intrigue marquée du sceau du tiers et de la justice et du calcul, la complexité.
 
 La connexion entre le multiple ne se réduit pas à un calcul, c'est une manière de la réalisation concrète que d'être pénétré par l'altérité, en tant que monadique, c'est à dire aussi en tant qu'inter-monadique, intégrant la dimension du multiple. La route est à tous, les *gens* font des groupes, les gens viennent 1 par 1, et l'un attend devant la porte tandis que l'autre prend son temps. La multiplicité intrinsèque à la réalisation mondaine de l'intrigue métaphysique est une dimension constituante et signifiante du monde en tant que chair, en tant que corporéité.
 
@@ -254,15 +254,15 @@ Faire l'amour en public
 
 ### Monade Enchâssée
 
-La monade (Saara) est pénétrée – de l'intérieur – par le rapport de Saara avec l'AT.
+La monade (XXXXX) est pénétrée – de l'intérieur – par le rapport de XXXXX avec l'AT.
 
 La monade enchâssée, c'est la jalousie, par exemple. Quand plusieurs visages
 
-J'entretiens un rapport avec AT qui reste ontologiquement, d'abord, dans les strictes limites de la clôture de la monade Saara. Mais mon rapport à cet homme là n'est pas simplement ontologique, puisque je pourrais l'aimer, le détester, il est visage. Il est une radicale altérité incarnée dans un visage (révélation).
+J'entretiens un rapport avec AT qui reste ontologiquement, d'abord, dans les strictes limites de la clôture de la monade XXXXX. Mais mon rapport à cet homme là n'est pas simplement ontologique, puisque je pourrais l'aimer, le détester, il est visage. Il est une radicale altérité incarnée dans un visage (révélation).
 
-Quid de son amour pour lui ?? Peut-on faire sans une théorie de l'esprit (là je suis peut être à l'ouest..) « Saara est amoureuse d'un homme qui s'appelle AT !? » comment un tel énoncé pouvait-il signifier ? Et que celà doit nous apprendre de la réalisation inter-monadique de l'intrigue ?
+Quid de son amour pour lui ?? Peut-on faire sans une théorie de l'esprit (là je suis peut être à l'ouest..) « XXXXX est amoureuse d'un homme qui s'appelle AT !? » comment un tel énoncé pouvait-il signifier ? Et que celà doit nous apprendre de la réalisation inter-monadique de l'intrigue ?
 
-Un fait intéressant : que dire de la « monade » qui unirait Saara à AT ? Peut-elle être autre-chose qu'une considération purement ontologique, un constat qui viendrait conséquemment atiser la vraie monade, celle du sujet à Saara, ou celle du sujet à AT.
+Un fait intéressant : que dire de la « monade » qui unirait XXXXX à AT ? Peut-elle être autre-chose qu'une considération purement ontologique, un constat qui viendrait conséquemment atiser la vraie monade, celle du sujet à XXXXX, ou celle du sujet à AT.
 
 Y a-t-il un autre rampant encore quand le sujet fait de la philosophie
 
@@ -273,8 +273,8 @@ Méthode :
 ### corporéité
 
 C'est là une difficulté importante pour penser l'incarnation relationnelle même, tout en conservant un point de vue absolument solipsiste. Les formulations vont être difficiles.
-Considérons une monade : par exemple celle de SAARA. Les corps en tant que choses nous guident vers une compréhension bi-polaire de la relation. En effet, quand Saara et moi nous nous regardons dans le miroir, c'est bien deux objets distincts que nous voyons. L'épistémologie que nous devons trouver n'est pas celle qui considère les objets dans leur stature, dans leur être statique. Elle s'intéresse à la relation, et non pas à la relation comme lien entre deux pôles, mais à la relation comme contact, proximité, désir, sainteté (en tentant ici d'être le plus fidèle possible aux descriptions levinassiennes). Ainsi, même si dans le miroir, nous voyons bien deux corps distincts immobiles, nous devons comprendre -rejoignant ici une remarque heideggerienne - que le rapport à l'étant qui consiste à simplement prendre en considération n'est pas le mode originaire du rapport à l'étant intra-mondain. La corporéité du rapport fondant (sans fondement) la monade SAARA est celle d'une manipulation, sans doute, c'est à dire d'un faire, mais d'un faire traversé, inspiré, par la signifiance, la tension du désir et de la sainteté.
-Quand nous voudrons ici parler de corporéité, il ne s'agira pas de parler de cette chose aux contours clairement identifiés, avec des pieds, des mains, des organes internes et externes, il ne s'agira pas non-plus seulement de parler d'un leib, pouvoir d'action et de perception. Il s'agira de prendre en compte, avec Leroi-Gourhan et Simondon, avec Derrida, un corps explosé, exteriorisé, un corps traversé par la distance - embryon d'espace (puisque l'espace est seulement intelligible à partir de cette séparation). Un corps séparé - comme ma peau ne touche jamais celle de SAARA - mais un corps **dispersé** en de multiples monades. Un corps **suspendu** aux inscriptions, aux possessions, et aux promesses.
+Considérons une monade : par exemple celle de XXXXX. Les corps en tant que choses nous guident vers une compréhension bi-polaire de la relation. En effet, quand XXXXX et moi nous nous regardons dans le miroir, c'est bien deux objets distincts que nous voyons. L'épistémologie que nous devons trouver n'est pas celle qui considère les objets dans leur stature, dans leur être statique. Elle s'intéresse à la relation, et non pas à la relation comme lien entre deux pôles, mais à la relation comme contact, proximité, désir, sainteté (en tentant ici d'être le plus fidèle possible aux descriptions levinassiennes). Ainsi, même si dans le miroir, nous voyons bien deux corps distincts immobiles, nous devons comprendre -rejoignant ici une remarque heideggerienne - que le rapport à l'étant qui consiste à simplement prendre en considération n'est pas le mode originaire du rapport à l'étant intra-mondain. La corporéité du rapport fondant (sans fondement) la monade XXXXX est celle d'une manipulation, sans doute, c'est à dire d'un faire, mais d'un faire traversé, inspiré, par la signifiance, la tension du désir et de la sainteté.
+Quand nous voudrons ici parler de corporéité, il ne s'agira pas de parler de cette chose aux contours clairement identifiés, avec des pieds, des mains, des organes internes et externes, il ne s'agira pas non-plus seulement de parler d'un leib, pouvoir d'action et de perception. Il s'agira de prendre en compte, avec Leroi-Gourhan et Simondon, avec Derrida, un corps explosé, exteriorisé, un corps traversé par la distance - embryon d'espace (puisque l'espace est seulement intelligible à partir de cette séparation). Un corps séparé - comme ma peau ne touche jamais celle de XXXXX - mais un corps **dispersé** en de multiples monades. Un corps **suspendu** aux inscriptions, aux possessions, et aux promesses.
 Bien sûr, en prenant de telles largesses, on court le risque de perdre en compréhension ce que l'on gagnera en extension. Mais peut être qu'en courant ce risque on pourra revenir au corps à corps, comme Ulysse après son voyage.
 Nous pourrions prendre comme guide provisoire, et non sans quelques précautions et infidélités sans doute, le mythe des **êtres doubles** tel qu'exposé par Aristophane dans le banquet.
 
