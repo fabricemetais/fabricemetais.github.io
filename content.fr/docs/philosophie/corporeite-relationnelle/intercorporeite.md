@@ -19,9 +19,12 @@ Avec Merleau-Ponty, lorsque je perçois le corps d'une autre personne “[tout] 
 
 Le corps d’autrui et le corps du sujet sont liés par une intercorporéité - soit une communauté primitive, intersubjective et charnelle, du sensible. Le chiasme, par lequel le sentant et le senti s’entrelacent dans le corps propre, se prolonge jusqu’au corps d’autrui (Merleau-Ponty 2010, p. 1276-1277)
 
-## L'intercorporéité n'est pas un acte de connaissance
+{{% details title="L'intercorporéité n'est pas un acte de connaissance" open=false %}}
 L'intercorporéité, par laquelle la sensibilité du corps intentionnel du sujet se prolonge jusque dans le corps d’autrui, ne saurait être “[confondue] avec un acte de connaissance” (Merleau-Ponty 1976, p. 215).
-“[Il] n’y a là ni comparaison, ni analogie, ni projection, ou « introjection »” (Merleau-Ponty 2010, p. 1276).
+{{% /details %}}
+
+
+
 
 ## Le corps débarassé du découpage individuel
 
