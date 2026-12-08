@@ -212,6 +212,11 @@ La différence radicale entre avenir et urgence. On peut mettre ces deux notions
 
 La monade est une personne ; la monade est un nom propre ; nom propre et histoire ; histoire et connaître quelqu'un
 
+L'espace
+l'espace et la monade -> être attiré dans une direction, principe dynamique
+l'espace et le rapport inter-monadique -> être appelé de toutes parts, principe de l'immobilité
+le temps
+
 #### %anthropologie,%solipsisme,%animaux
 
 Le monadisme relationnel s'inscrit dans le sillon des questions formulables à partir de la réduction phénoménologique. Il ne s'agit pas d'une anthropologie mais d'une solipsologie, d'une érologie, et, avant tout, d'une lettre d'amour.
