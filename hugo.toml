@@ -10,7 +10,7 @@ theme = 'hugo-book'
 defaultContentLanguage = 'fr'
 defaultContentLanguageInSubdir = false
 
-copyright = '[© CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode)'
+copyright = '© 2026 Fabrice Métais. All rights reserved'
 
 # Book configuration
 disablePathToLower = true
