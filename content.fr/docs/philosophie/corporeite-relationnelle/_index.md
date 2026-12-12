@@ -1,5 +1,5 @@
 ---
-title: "Corporéité relationnelle : le monde à l’intérieur du corps"
+title: "Corporéité"
 weight: 30
 params:
   bookCollapseSection: true
