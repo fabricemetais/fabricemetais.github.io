@@ -20,3 +20,10 @@ Cette description donne l'idée d'une spatialité homogène, essentiellement acc
 >Ici et là-bas ne s’échangent plus dans un espace neutre; ils s’inversent selon que je me trouve, ou non, en situation de réduction érotique. (Jean-Luc Marion, Le phénomène érotique, p. 56)
 
 
+Notons 4 points :
+
+1. Un renversement de l'espace par lequel l'ici se reçoit à partir du là-bas qui précède.
+2. Un espace radicalement asymétrique et marqué par une esthétique, une *aisthesis*, qui n'est pas celle d'une pure transparence (qu'on peut penser à partir de la proxémie de E. T. Hall) : une non-immédiateté qui est celle d'un espacement (Nancy), d'une différance (Derrida).
+3. Un espace qui fait sens comme possibilité à parcourir dans l'urgence éthique ou l'impatience érotique (qu'on peut décrire en relisant et en réinterprétant le concept heideggérien de déloignement).
+4. Un espace relationnel qui, souvent (mais peut-être pas essentiellement), est un espace interactionnel : l'espace d'une danse, un espace ouvert par une corporéité relationnelle en laquelle mes muscles sont guidés par tes appels.
+
