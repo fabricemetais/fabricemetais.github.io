@@ -9,7 +9,7 @@ layout: landing
 L'amour tel qu'on le vit, <br />
 par l'expérience d'un monde, <br />
 au contact de l'autre, <br />
-des autres.<br /><br />
+des autres.<br />
 
 Explorations philosophiques et artistiques.
 
@@ -20,13 +20,12 @@ Explorations philosophiques et artistiques.
 
 {{% columns %}}
 - ## Philosophie {anchor=false}
-  Description de l'expérience et du monde vécu, <br /> avec l'Autre comme source de sens.<br />
-  Inspirée par la phénoménologie d'Emmanuel Lévinas, <br />en dialogue avec la philosophie de la technique, les sciences cognitives, l'esthétique, etc.<br />
+  Penser l'intrigue autre/être avec Lévinas et au-delà, en dialogue avec : la philosophie de la technique, les sciences cognitives, l'esthétique, et d'autres encore.
 
 - ## Arts {anchor=false}
-  Dispositifs divers, installations, expérimentations technologiques, protocoles, performances, etc.
+  Dispositifs divers : installations, expérimentations technologiques, protocoles, performances, pièces sonores, poêmes.
   
 - ## Fabrice Métais {anchor=false}
-  Un peu ingénieur, artiste auto-didacte, phénoménologue.
+  Ingénieur, artiste auto-didacte, phénoménologue.
 {{% /columns %}}
 
