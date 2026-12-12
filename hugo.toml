@@ -74,7 +74,7 @@ enableGitInfo = true
   weight = 30
 [[menu.home]]
   name = 'Contact'
-  url = 'https:///docs/contact.md'
+  url = '/docs/contact.md'
   weight = 40
 
 # [[menu.before]]
