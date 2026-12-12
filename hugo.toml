@@ -72,6 +72,10 @@ enableGitInfo = true
   name = 'Github'
   url = 'https://github.com/alex-shpak/hugo-book/'
   weight = 30
+[[menu.home]]
+  name = 'Contact'
+  url = 'https:///docs/contact.md'
+  weight = 40
 
 # [[menu.before]]
 [[menu.after]]
