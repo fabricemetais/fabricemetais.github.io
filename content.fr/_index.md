@@ -6,7 +6,11 @@ layout: landing
 
 # Amour vécu {anchor=false}
 
-L'amour tel qu'on le vit, par l'expérience d'un monde, au contact de l'autre, des autres.<br />
+L'amour tel qu'on le vit, <br />
+par l'expérience d'un monde, <br />
+au contact de l'autre, <br />
+des autres.<br /><br />
+
 Explorations philosophiques et artistiques.
 
 {{<button href="/docs/présentation/">}}Présentation{{</button>}}
@@ -18,12 +22,11 @@ Explorations philosophiques et artistiques.
 - ## Philosophie {anchor=false}
   Description de l'expérience et du monde vécu, <br /> avec l'Autre comme source de sens.<br />
   Inspirée par la phénoménologie d'Emmanuel Lévinas, <br />en dialogue avec la philosophie de la technique, les sciences cognitives, l'esthétique, etc.<br />
-  {{<button href="/docs/philosophie/">}}Entrer{{</button>}}
 
-- ## Lisible {anchor=false}
-  Une mise en page épurée, avec navigation latérale et table des matières.
-
+- ## Arts {anchor=false}
+  Dispositifs divers, installations, expérimentations technologiques, protocoles, performances, etc.
+  
 - ## Fabrice Métais {anchor=false}
-  Les fonctions essentielles restent disponibles sans JavaScript.
+  Un peu ingénieur, artiste auto-didacte, phénoménologue.
 {{% /columns %}}
 
